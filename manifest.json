@@ -1,19 +1,119 @@
 {
  "apps": {
   "crystalwheel": {
-   "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.apk",
-   "apkFile": "CrystalWheel-glass-1.0.0.apk",
+   "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+   "apkFile": "CrystalWheel-glass-1.0.1.apk",
+   "apkMirrors": [
+    "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+    "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+    "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+    "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+    "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/CrystalWheel-glass-1.0.0.apk"
+   ],
    "apkSize": 1086967,
    "category": "游戏工具",
-   "changelogApk": "左下六键默认改为引擎 E、近光灯 L、远光灯 K、闪远光 J、警示灯 O、接挂车 T，功能、键位、状态同步；已改布局不覆盖，恢复默认生效。\n左上四键默认改为大灯、第三人称、气喇叭、第一人称；底部四键默认改为双闪、雨刷、手刹、ACC。\n简约线条图标默认灰色，点亮变色：引擎黄色、近光绿色、远光蓝色、闪远光蓝色、警示灯黄色、接挂车红色；大灯绿色、气喇叭黄色、第一/第三人称蓝色、双闪红色、雨刷绿色、手刹红色、ACC 蓝色。\n左上四键图标缩小，不再挡住文字。\n主题配色取色器改自绘液态玻璃界面，不再用安卓原生旧界面。\n方向盘样式改名：三辐方向盘、四辐方向盘。\n近光灯图标三条光线都朝下斜。",
-   "changelogExe": "同步新版驾驶界面，正式连接时默认布局、图标颜色与取色器一致。\n同步方向盘样式改名。\n同步近光灯图标三条光线朝下斜。",
+   "changelogApk": "修复所有按键失效（只有方向盘和油门刹车能用）：按键映射改为等电脑确认、未确认自动重发，按键按下时也会补发；老配置缺失的默认六键自动补齐。\n方向盘延迟优化：触摸转向立即发送不走节流，取触摸合并事件最新位置；空闲不再每帧发包堵住转向包；陀螺仪转向平滑加快、滞后减小。",
+   "changelogExe": "修复所有按键失效：服务端内置全部按键默认映射，映射下发丢失也能用；自动给欧卡2档案每个动作补键盘绑定（只有手柄绑定的档案也能认键盘注入），退出自动还原；键盘注入带虚拟键码，被系统拒绝时日志提示。\n同步新版驾驶界面与方向盘延迟优化，正式连接手机与电脑必须同为 1.0.1 一起换。",
    "developer": "NanCypress（二改界面）",
    "developerShort": "NanCypress",
-   "exe": "https://github.com/lnan1314/nancypress-store/releases/download/v1.0.0/CrystalWheel-glass-1.0.0.exe",
-   "exeFile": "CrystalWheel-glass-1.0.0.exe",
-   "exeSize": 55959170,
+   "exe": "https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe",
+   "exeFile": "CrystalWheel-glass-1.0.1.exe",
+   "exeMirrors": [
+    "https://gh-proxy.com/https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe",
+    "https://ghproxy.net/https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe",
+    "https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe"
+   ],
+   "exeParts": [
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part1",
+     "sha256": "3f3c33e6f9168b4087dbd60692757eb2d01490073058646f6e42b85f177f07ec",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part1"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part2",
+     "sha256": "688a3237351aef84f9aef5eaebf1339a8630889381acb6ab671a90f9d6f9186b",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part2"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part3",
+     "sha256": "07f2dde0c11812f3a665963468d3baa8b7268b74d2e78667a1643742f47fdbf9",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part3"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part4",
+     "sha256": "c27f3fcc1ae9f1150c472afe68cdd7e570cd6dc599be382f97c9842a5e14594c",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part4"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part5",
+     "sha256": "b6916a55bbe325734cd37e6e1dc12a21931b47bb77bf4fd0e13e8dee8e7ceda3",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part5"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part6",
+     "sha256": "43c34b5fde3b890a4c76a47992a2084b7cd8b5c53c1e2c1958c835173e33cfa7",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part6"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part7",
+     "sha256": "6730d62c81c8a2098b5903e5dc9d90691735ab2ba0e724caa8ad0160ef441433",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part7"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part8",
+     "sha256": "faae9dd4d1077351836193a9f8e42a4b38ae51bc3adced3574321eeed2439fbd",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part8"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part9",
+     "sha256": "9f77be60ff556b2e110a0700d63f85d1e9fcd3f0f3aa766bedddb565ecb45ee1",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part9"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part10",
+     "sha256": "edebc81f2f11f97a6692b4704bb61b91d8c2805d066256556c0a3cfd4b91377e",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part10"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part11",
+     "sha256": "3658732b742e32d8a354b7be4b65edce2c921939d5a826de2e3298c05ecf0dff",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part11"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part12",
+     "sha256": "32c43b192a9e0232b71e2f655ebfb394ba3d52d4de5aab56db1e354a1869bce6",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part12"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part13",
+     "sha256": "808dfe6baa5787d81075983688d203f51e12266aeb4e0ecf415265fa42b58509",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part13"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.0.exe.part14",
+     "sha256": "78d41c93a05b61245af599597e2244073aa9cfefd7e833aa277520e036a03508",
+     "size": 3959170,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part14"
+    }
+   ],
+   "exeSha256": "837ebd78fad9375291fd35d3345ae639b6ff16c44bf41a503146e2e243d2cdbe",
+   "exeSize": 55964342,
    "featured": true,
-   "getNote": "APK 和 EXE 一起下载：APK 下载完调起系统安装器，EXE 保存到手机 Download 文件夹，正式连接时手机与电脑必须同为 1.0.0 一起用。",
+   "getNote": "APK 和 EXE 一起下载：APK 下载完调起系统安装器，EXE 保存到手机 Download 文件夹，正式连接时手机与电脑必须同为 1.0.1 一起用。",
    "gradient": "linear-gradient(150deg,#123a6d,#1c6dd9 55%,#39b6e8)",
    "highlights": [
     "液态玻璃界面：悬浮玻璃控件、连续曲率圆角、果冻回弹动效",
@@ -29,7 +129,7 @@
    "keywords": "方向盘 驾驶 游戏 陀螺仪 模拟 crystal wheel",
    "kicker": "精选推荐",
    "name": "CrystalWheel 液态玻璃版",
-   "notes": "【APK】\n左下六键默认改为引擎 E、近光灯 L、远光灯 K、闪远光 J、警示灯 O、接挂车 T，功能、键位、状态同步；已改布局不覆盖，恢复默认生效。\n左上四键默认改为大灯、第三人称、气喇叭、第一人称；底部四键默认改为双闪、雨刷、手刹、ACC。\n简约线条图标默认灰色，点亮变色。\n左上四键图标缩小，不再挡住文字。\n主题配色取色器改自绘液态玻璃界面。\n方向盘样式改名：三辐方向盘、四辐方向盘。\n近光灯图标三条光线都朝下斜。\n【EXE】\n同步新版驾驶界面，正式连接时默认布局、图标颜色与取色器一致。\n同步方向盘样式改名。\n同步近光灯图标三条光线朝下斜。",
+   "notes": "【APK】\n修复所有按键失效（只有方向盘和油门刹车能用）：按键映射改为等电脑确认、未确认自动重发，按键按下时也会补发；老配置缺失的默认六键自动补齐。\n方向盘延迟优化：触摸转向立即发送不走节流，取触摸合并事件最新位置；空闲不再每帧发包堵住转向包；陀螺仪转向平滑加快、滞后减小。\n【EXE】\n修复所有按键失效：服务端内置全部按键默认映射，映射下发丢失也能用；自动给欧卡2档案每个动作补键盘绑定（只有手柄绑定的档案也能认键盘注入），退出自动还原；键盘注入带虚拟键码，被系统拒绝时日志提示。\n同步新版驾驶界面与方向盘延迟优化，正式连接手机与电脑必须同为 1.0.1 一起换。",
    "openSource": "原作者：AAA斯堪尼亚重卡朱师傅。原项目：https://github.com/Zrx66688/CrystalWheel（MIT 开源）。本版只改 UI，核心功能归原作者所有。",
    "order": 1,
    "packageName": "com.pocketwheel.app",
@@ -65,7 +165,7 @@
    "status": "正式版",
    "subtitle": "手机变电脑游戏方向盘",
    "tagline": "把手机横过来，就是一台方向盘。液态玻璃界面，自动挡和序列档都能开。",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   "mycarting": {
    "apkFile": "MyCarting-glass-1.17.22.apk",
@@ -357,18 +457,37 @@
    "version": "1.17.22"
   }
  },
+ "manifestMirrors": [
+  "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
+  "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
+  "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
+  "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
+  "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/manifest.json",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/manifest.json",
+  "https://lnan1314.github.io/nancypress-store/manifest.json"
+ ],
  "name": "NanCypress 软件发布",
  "store": {
-  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.57.apk",
-  "apkFile": "NanCypress-Store-0.1.57.apk",
+  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
+  "apkFile": "NanCypress-Store-0.1.58.apk",
+  "apkMirrors": [
+   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
+   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
+   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
+   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
+   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.58.apk"
+  ],
   "apkSize": 206482,
-  "changelogApk": "软件图标换为简约横排大写 NC 白字蓝底，桌面与商店内同步；修复主界面获取按钮边缘锯齿；按钮状态按本机安装情况显示：已安装同版显示「打开」点开软件，有新版显示「更新」，未安装显示「获取」，今日/App/详情/搜索一致。",
-  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.57",
+  "changelogApk": "所有下载多镜像自动切换：商店更新、APK、分段包、EXE 一个镜像失败自动换下一个重试，不用手动点。\nCrystalWheel EXE 改分 14 段走国内镜像下载、自动合并并校验，不再只走 GitHub Releases。\n清单读取多镜像，网站提供国内镜像链接。",
+  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.58",
   "id": "store",
   "name": "NC Store",
-  "notes": "【APK】\n软件图标换为简约横排大写 NC 白字蓝底，桌面与商店内同步；修复主界面获取按钮边缘锯齿；按钮状态按本机安装情况显示：已安装同版显示「打开」点开软件，有新版显示「更新」，未安装显示「获取」，今日/App/详情/搜索一致。",
+  "notes": "【APK】\n所有下载多镜像自动切换：商店更新、APK、分段包、EXE 一个镜像失败自动换下一个重试，不用手动点。\nCrystalWheel EXE 改分 14 段走国内镜像下载、自动合并并校验，不再只走 GitHub Releases。\n清单读取多镜像，网站提供国内镜像链接。",
   "subtitle": "手机商店，读 GitHub 清单下载和更新",
-  "version": "0.1.57"
+  "version": "0.1.58"
  },
- "updatedAt": "2026-12-30T01:00:30+08:00"
+ "updatedAt": "2026-12-30T01:11:16+08:00",
+ "website": "https://lnan1314.github.io/nancypress-store/",
+ "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }

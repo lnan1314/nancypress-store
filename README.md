@@ -7,6 +7,7 @@
 - GitHub 用户名：`lnan1314`
 - 仓库：`nancypress-store`（公开仓库）
 - 网站主链接：https://lnan1314.github.io/nancypress-store/
+   国内镜像网站 https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html
 - 更新清单（原站）：https://lnan1314.github.io/nancypress-store/manifest.json
 - 更新清单（国内 CDN 镜像，商店默认读这个）：
   https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json
