@@ -359,16 +359,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.45.apk",
-    "apkFile": "NanCypress-Store-0.1.45.apk",
-    "apkSize": 202386,
-    "changelogApk": "全部大按钮改普通按钮：纯蓝/浅灰、圆角14、文字居中，按压缩放果冻，无内层错位无残角。",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.46.apk",
+    "apkFile": "NanCypress-Store-0.1.46.apk",
+    "apkSize": 218770,
+    "changelogApk": "新增下载页（「我的」→下载）：一条式列表显示图标、名称、进度条、百分比、已下/总大小和状态，完成可直接安装。\n后台下载：前台服务运行，切后台/关界面继续；通知栏显示图标、名称、百分比和进度条，点击回下载页，完成通知点击安装；适配 ColorOS 流体云（Android 16 Live Updates），胶囊一边图标一边百分比。\n防重复下载：下载中点获取进下载页看进度不新建任务；已下完点获取直接安装不重下；已安装同版本显示打开；每个软件只保留一份安装包，自动清理旧的重复副本文件。\n暂停/继续/取消：下载中按钮变暂停，暂停保留进度，继续断点续下（分段包按段偏移续）；下载页和通知里都有暂停、继续、取消。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n全部大按钮（下载 APK、先不装等）不用液态玻璃层，改普通按钮：纯蓝/浅灰、圆角14、文字居中，按压整体缩放果冻回弹，无内层错位、无残角。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n新增下载页（「我的」→下载）：一条式列表显示图标、名称、进度条、百分比、已下/总大小和状态，完成可直接安装。\n后台下载：前台服务运行，切后台/关界面继续；通知栏显示图标、名称、百分比和进度条，点击回下载页，完成通知点击安装；适配 ColorOS 流体云（Android 16 Live Updates），胶囊一边图标一边百分比。\n防重复下载：下载中点获取进下载页看进度不新建任务；已下完点获取直接安装不重下；已安装同版本显示打开；每个软件只保留一份安装包，自动清理旧的重复副本文件。\n暂停/继续/取消：下载中按钮变暂停，暂停保留进度，继续断点续下（分段包按段偏移续）；下载页和通知里都有暂停、继续、取消。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.45"
+    "version": "0.1.46"
   },
-  "updatedAt": "2026-12-30 00:10"
+  "updatedAt": "2026-12-30 00:16"
 }
