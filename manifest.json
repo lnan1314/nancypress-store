@@ -359,16 +359,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.49.apk",
-    "apkFile": "NanCypress-Store-0.1.49.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.51.apk",
+    "apkFile": "NanCypress-Store-0.1.51.apk",
     "apkSize": 218770,
-    "changelogApk": "安装完成后自动删除安装包只留记录；下载记录右上角小叉号可删除记录。",
+    "changelogApk": "dock 左胶囊长条背景加液态玻璃折射，与搜索钮一致；白色透镜和拖动吸附不变。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n安装完成后自动删除安装包只留记录；下载记录右上角小叉号可删除记录。",
+    "notes": "【APK】\ndock 左胶囊长条背景加液态玻璃折射，与搜索钮一致；白色透镜和拖动吸附不变。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.49"
+    "version": "0.1.51"
   },
-  "updatedAt": "2026-12-30T00:32:00.696192+08:00"
+  "updatedAt": "2026-12-30T00:38:03.819427+08:00"
 }
