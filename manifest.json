@@ -359,16 +359,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.51.apk",
-    "apkFile": "NanCypress-Store-0.1.51.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.52.apk",
+    "apkFile": "NanCypress-Store-0.1.52.apk",
     "apkSize": 218770,
-    "changelogApk": "dock 左胶囊长条背景加液态玻璃折射，与搜索钮一致；白色透镜和拖动吸附不变。",
+    "changelogApk": "修复拖动 dock 透镜松手页面不切换：拖动落点吸附后同步切页，点击切换不变。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\ndock 左胶囊长条背景加液态玻璃折射，与搜索钮一致；白色透镜和拖动吸附不变。",
+    "notes": "【APK】\n修复拖动 dock 透镜松手页面不切换：拖动落点吸附后同步切页，点击切换不变。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.51"
+    "version": "0.1.52"
   },
-  "updatedAt": "2026-12-30T00:38:03.819427+08:00"
+  "updatedAt": "2026-12-30T00:39:13.119218+08:00"
 }
