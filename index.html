@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NanCypress 软件发布</title>
+<meta name="description" content="CrystalWheel 液态玻璃版与 NC Store 下载和更新">
+<link rel="icon" href="assets/nc-store.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<main>
+  <header class="head">
+    <div class="date">软件发布</div>
+    <h1>NanCypress</h1>
+    <p>每次做的新软件都发在这里。手机装 NC Store 后，打开就能读这个网站的清单，直接下载和更新。</p>
+  </header>
+
+  <section class="hero glass">
+    <img class="hero-img" src="assets/shots/demo.jpg" alt="CrystalWheel 驾驶界面真实截图">
+    <div class="hero-body">
+      <div class="kicker">精选推荐</div>
+      <h2>CrystalWheel 液态玻璃版</h2>
+      <p>把手机横过来，就是一台方向盘。液态玻璃界面，自动挡和序列档都能开。</p>
+      <div id="heroMeta" class="meta">正在读取最新版本……</div>
+    </div>
+  </section>
+
+  <h2 class="section">全部软件</h2>
+  <div id="apps"><p class="muted">正在读取 manifest.json……</p></div>
+
+  <h2 class="section">真实截图</h2>
+  <div class="shots">
+    <figure><img src="assets/shots/demo.jpg" alt="驾驶演示"><figcaption>横屏就是方向盘</figcaption></figure>
+    <figure><img src="assets/shots/gyro.jpg" alt="陀螺仪转向"><figcaption>陀螺仪转向</figcaption></figure>
+    <figure><img src="assets/shots/settings.jpg" alt="手感设置"><figcaption>手感设置</figcaption></figure>
+    <figure><img src="assets/shots/keypicker.jpg" alt="可替换按键"><figcaption>可替换按键</figcaption></figure>
+    <figure><img src="assets/shots/pairing.jpg" alt="配对连接"><figcaption>配对连接</figcaption></figure>
+  </div>
+
+  <section class="card glass">
+    <h3>出处</h3>
+    <p>CrystalWheel 原作者：AAA斯堪尼亚重卡朱师傅。原项目 <a href="https://github.com/Zrx66688/CrystalWheel">github.com/Zrx66688/CrystalWheel</a>（MIT 开源）。液态玻璃版只改 UI，核心功能归原作者所有，二改：NanCypress。</p>
+    <p class="muted">正式连接时，手机 APK 与电脑 EXE 必须同版本一起换。</p>
+  </section>
+  <footer class="muted" id="foot">NC Store 会读取本站 manifest.json 检查更新。</footer>
+</main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
