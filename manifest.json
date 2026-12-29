@@ -23,7 +23,7 @@
         "演示模式不用连接电脑也能先摸界面",
         "配置存在手机本地，重连不用重新设置"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/crystalwheel.png?v=0.1.41",
+      "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/crystalwheel.png?v=0.1.42",
       "id": "crystalwheel",
       "intro": "CrystalWheel 把安卓手机变成电脑游戏的方向盘：手机横屏当方向盘和踏板，电脑端运行接收程序，两个设备在同一局域网配对后就能开。这一版在原项目基础上只重做界面，换成液态玻璃风格，核心连接与控制功能为原作者成果。",
       "keywords": "方向盘 驾驶 游戏 陀螺仪 模拟 crystal wheel",
@@ -85,7 +85,7 @@
         "画面铺满全屏延伸进挖孔区，UI 内收不被裁切",
         "布局编辑器同步新控件，拖动调大小保存生效"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/mycarting.png?v=0.1.41",
+      "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/mycarting.png?v=0.1.42",
       "id": "mycarting",
       "intro": "MyCarting 卡丁车模拟器的液态玻璃 UI 改版：只改 UI，游戏逻辑、赛道、车辆、联机与原有入口不变。主菜单、弹窗、加载页和驾驶 HUD 全换半透明玻璃，方向盘横向滑动转向、松手回正，油门刹车两个独立踏板并排在右手边。安装包约 154MB，下载走 GitHub Release，国内可能慢。与原版签名不同，需先卸载原版再安装本版，卸载可能清除原版存档与设置。",
       "keywords": "卡丁车 赛车 驾驶 mycarting karting",
@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.41.apk",
-    "apkFile": "NanCypress-Store-0.1.41.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.42.apk",
+    "apkFile": "NanCypress-Store-0.1.42.apk",
     "apkSize": 198290,
-    "changelogApk": "软件图标铺满圆角框，去除四周白边。",
+    "changelogApk": "真实返回键与搜索钮统一为 GUI 预览的液态玻璃折射边环，磨砂滑杆实时生效。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n软件图标铺满圆角框：详情大图标、列表、今日大卡、搜索统一 object-fit cover 无内边距无白底衬，图标源图透明圆角已填满。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n真实返回键与搜索钮统一为 GUI 预览的液态玻璃折射边环，磨砂滑杆实时生效。全部真实返回键、搜索钮与 GUI 预览返回键同一套样式与光学参数，半透明玻璃底。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.41"
+    "version": "0.1.42"
   },
-  "updatedAt": "2026-12-29T23:31:00+08:00"
+  "updatedAt": "2026-12-29T23:56:00+08:00"
 }
