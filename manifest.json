@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.35.apk",
-    "apkFile": "NanCypress-Store-0.1.35.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.36.apk",
+    "apkFile": "NanCypress-Store-0.1.36.apk",
     "apkSize": 198290,
-    "changelogApk": "dock 重影修复：折射回原库薄边参数、透镜恢复白透镜单层渲染，图标文字不再双层拉歪，胶囊与搜索钮同高 62。GPU 合成优化：删嵌套合成层与卡片 clip-path/contain/isolation，动画只 transform/opacity，玻璃模糊 GPU 合成，精选/亮点卡圆角裁切干净。按钮文字对比度全面修复：主按钮蓝底白字、次按钮浅灰底蓝字、获取键浅底蓝字，禁用态可见，弹窗与页面按钮无白字白底。",
+    "changelogApk": "今日页只留软件大框：每个软件一张大卡（大图+名称+简介+图标+获取）上下排列，删掉功能亮点横滑区、关于页脚和其他重复板块，旧渲染代码删除。性能根治：内容卡片/列表/详情/设置全部普通白卡，删掉全部 lg-panel 折射面；只有 GUI 控件液态玻璃折射（dock 透镜、搜索钮/栏、返回键、获取键、滑杆、弹窗按钮），内容区无玻璃无遮罩。顶部渐变遮罩、背景光晕层、GUI 预览蒙层已删，只保留弹窗打开时的压暗遮罩。图片按显示尺寸标注宽高异步解码、非首图懒加载，滚动只改 opacity/transform 不重排。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\ndock 重影修复：折射回原库薄边参数、透镜恢复白透镜单层渲染，图标文字不再双层拉歪，胶囊与搜索钮同高 62。GPU 合成优化：删嵌套合成层与卡片 clip-path/contain/isolation，动画只 transform/opacity，玻璃模糊 GPU 合成，精选/亮点卡圆角裁切干净。按钮文字对比度全面修复：主按钮蓝底白字、次按钮浅灰底蓝字、获取键浅底蓝字，禁用态可见，弹窗与页面按钮无白字白底。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n今日页只留软件大框：每个软件一张大卡（大图+名称+简介+图标+获取）上下排列，删掉功能亮点横滑区、关于页脚和其他重复板块，旧渲染代码删除。性能根治：内容卡片/列表/详情/设置全部普通白卡，删掉全部 lg-panel 折射面；只有 GUI 控件液态玻璃折射（dock 透镜、搜索钮/栏、返回键、获取键、滑杆、弹窗按钮），内容区无玻璃无遮罩。顶部渐变遮罩、背景光晕层、GUI 预览蒙层已删，只保留弹窗打开时的压暗遮罩。图片按显示尺寸标注宽高异步解码、非首图懒加载，滚动只改 opacity/transform 不重排。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.35"
+    "version": "0.1.36"
   },
-  "updatedAt": "2026-12-29T23:15:13+08:00"
+  "updatedAt": "2026-12-29T23:19:32+08:00"
 }

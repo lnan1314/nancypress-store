@@ -23,10 +23,10 @@ function logHtml(info) {
 function shotsHtml(info) {
   const shots = info.screenshots || info.shots || [];
   if (!Array.isArray(shots) || !shots.length) return '';
-  return '<div class="shots">' + shots.map(sh => {
+  return '<div class="shots">' + shots.slice(0, 1).map(sh => {
     const img = typeof sh === 'string' ? sh : (sh.img || sh.url || sh.src || '');
     const cap = typeof sh === 'string' ? '' : (sh.cap || sh.title || '');
-    return img ? '<figure><img src="' + esc(fixUrl(img)) + '" alt=""></figure>' : '';
+    return img ? '<figure><img src="' + esc(fixUrl(img)) + '" alt="" width="793" height="364" loading="lazy" decoding="async"></figure>' : '';
   }).join('') + '</div>';
 }
 function card(info) {
@@ -58,10 +58,6 @@ fetch('manifest.json', { cache: 'no-cache' })
   .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
   .then(m => {
     const apps = manifestApps(m);
-    const hero = apps[0];
-    document.getElementById('heroMeta').textContent = hero
-      ? '最新版 ' + hero.version + ' · APK ' + fmtSize(hero.apkSize) +
-        (hero.exeSize ? ' · EXE ' + fmtSize(hero.exeSize) : '') : '';
     document.getElementById('apps').innerHTML =
       apps.map(card).join('') +
       (m.store ? card(m.store) : '');
@@ -71,5 +67,4 @@ fetch('manifest.json', { cache: 'no-cache' })
   .catch(e => {
     document.getElementById('apps').innerHTML =
       '<p class="muted">清单读取失败：' + esc(e.message) + '。部署到网站后会自动读取 manifest.json。</p>';
-    document.getElementById('heroMeta').textContent = '';
   });
