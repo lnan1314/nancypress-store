@@ -1,6 +1,7 @@
 'use strict';
 /* 网站 App 列表动态读 manifest.json 的 apps（对象或数组），
    以后往清单加软件，网站自动显示，不用改代码。store 单独一张卡。 */
+document.addEventListener('error', e => { const el=e.target; if (el && el.tagName==='IMG') { el.alt=''; el.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'; } }, true);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function fmtSize(n) {
   n = Number(n);
@@ -25,8 +26,8 @@ function shotsHtml(info) {
   return '<div class="shots">' + shots.map(sh => {
     const img = typeof sh === 'string' ? sh : (sh.img || sh.url || sh.src || '');
     const cap = typeof sh === 'string' ? '' : (sh.cap || sh.title || '');
-    return img ? '<figure><img src="' + esc(fixUrl(img)) + '" alt="' + esc(cap) +
-      '"><figcaption>' + esc(cap) + '</figcaption></figure>' : '';
+    return img ? '<figure><img src="' + esc(fixUrl(img)) + '" alt="">' +
+      '<figcaption>' + esc(cap) + '</figcaption></figure>' : '';
   }).join('') + '</div>';
 }
 function card(info) {
