@@ -21,8 +21,8 @@
 - CrystalWheel 液态玻璃版 1.0.0
   - `CrystalWheel-glass-1.0.0.apk`（1,086,967 字节）
   - `CrystalWheel-glass-1.0.0.exe`（55,959,170 字节）
-- NC Store 0.1.19
-  - `NanCypress-Store-0.1.19.apk`（1,362,011 字节）
+- NC Store 0.1.20
+  - `NanCypress-Store-0.1.20.apk`（1,370,203 字节）
 
 CrystalWheel 原作者：AAA斯堪尼亚重卡朱师傅，原项目
 https://github.com/Zrx66688/CrystalWheel（MIT 开源）。
@@ -50,10 +50,28 @@ GitHub Pages 原站和 Releases 在国内有时慢，EXE 尤其明显。
 4. 仓库 Releases → Draft a new release，建两个 Release 并上传安装包：
    - Tag `v1.0.0`：上传 `CrystalWheel-glass-1.0.0.apk` 和
      `CrystalWheel-glass-1.0.0.exe`
-   - Tag `v0.1.19`：上传 `NanCypress-Store-0.1.19.apk`
+   - Tag `v0.1.20`：上传 `NanCypress-Store-0.1.20.apk`
    文件名必须和 `manifest.json` 里写的完全一致（含 `.apk` / `.exe` 后缀）。
 5. 打开网站确认两个软件的版本、大小、下载按钮正常；打开 NC Store
    进更新页，确认服务器版本能读出来；再用手机流量实测国内可达。
+
+## App 列表动态读取清单（0.1.20）
+
+网站和 NC Store 的 App 列表都动态读 `manifest.json` 的 `apps`
+（对象 `{id: {...}}` 或数组 `[{id, ...}]` 都行）。往 `apps` 里加一个
+软件，商店今日/App/搜索/详情和网站自动显示，不用改代码。每个 app
+字段：`id`、`name`、`short`、`subtitle`、`icon`、`version`、`status`、
+`category`、`keywords`、`tagline`、`intro`、`highlights`、`screenshots`
+（`[{img, cap, sub}]`）、`developer`、`openSource`、`sourceUrl`、
+`apk`/`apkFile`/`apkSize`、`exe`/`exeFile`/`exeSize`、
+`changelogApk`/`changelogExe`、`gradient`、`kicker`、`order`、`featured`。
+图标、截图、下载链接可写仓库相对路径（如 `assets/xxx.png`、
+`downloads/Xxx-1.0.0.apk`），商店按清单地址解析。读不到清单时商店
+用内置 CrystalWheel 数据兜底，不空白、不假报。
+
+商店里点获取/更新时，有 exe 字段的 app 会 APK+EXE 一起下载：
+各自进度，APK 完调起安装器，EXE 保存到手机 Download 文件夹，
+任一失败单独重试。EXE 走 GitHub Releases，国内可能慢。
 
 ## 以后发新版怎么做
 

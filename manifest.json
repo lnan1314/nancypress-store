@@ -1,30 +1,85 @@
 {
-    "apps": {
-        "crystalwheel": {
-            "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.apk",
-            "apkFile": "CrystalWheel-glass-1.0.0.apk",
-            "apkSize": 1086967,
-            "changelogApk": "左下六键默认改为引擎 E、近光灯 L、远光灯 K、闪远光 J、警示灯 O、接挂车 T，功能、键位、状态同步；已改布局不覆盖，恢复默认生效。\n左上四键默认改为大灯、第三人称、气喇叭、第一人称；底部四键默认改为双闪、雨刷、手刹、ACC。\n简约线条图标默认灰色，点亮变色：引擎黄色、近光绿色、远光蓝色、闪远光蓝色、警示灯黄色、接挂车红色；大灯绿色、气喇叭黄色、第一/第三人称蓝色、双闪红色、雨刷绿色、手刹红色、ACC 蓝色。\n左上四键图标缩小，不再挡住文字。\n主题配色取色器改自绘液态玻璃界面，不再用安卓原生旧界面。\n方向盘样式改名：三辐方向盘、四辐方向盘。\n近光灯图标三条光线都朝下斜。",
-            "changelogExe": "同步新版驾驶界面，正式连接时默认布局、图标颜色与取色器一致。\n同步方向盘样式改名。\n同步近光灯图标三条光线朝下斜。",
-            "exe": "https://github.com/lnan1314/nancypress-store/releases/download/v1.0.0/CrystalWheel-glass-1.0.0.exe",
-            "exeFile": "CrystalWheel-glass-1.0.0.exe",
-            "exeSize": 55959170,
-            "id": "crystalwheel",
-            "name": "CrystalWheel 液态玻璃版",
-            "notes": "【APK】\n左下六键默认改为引擎 E、近光灯 L、远光灯 K、闪远光 J、警示灯 O、接挂车 T，功能、键位、状态同步；已改布局不覆盖，恢复默认生效。\n左上四键默认改为大灯、第三人称、气喇叭、第一人称；底部四键默认改为双闪、雨刷、手刹、ACC。\n简约线条图标默认灰色，点亮变色。\n左上四键图标缩小，不再挡住文字。\n主题配色取色器改自绘液态玻璃界面。\n方向盘样式改名：三辐方向盘、四辐方向盘。\n近光灯图标三条光线都朝下斜。\n【EXE】\n同步新版驾驶界面，正式连接时默认布局、图标颜色与取色器一致。\n同步方向盘样式改名。\n同步近光灯图标三条光线朝下斜。",
-            "version": "1.0.0"
+  "apps": {
+    "crystalwheel": {
+      "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.apk",
+      "apkFile": "CrystalWheel-glass-1.0.0.apk",
+      "apkSize": 1086967,
+      "category": "游戏工具",
+      "changelogApk": "左下六键默认改为引擎 E、近光灯 L、远光灯 K、闪远光 J、警示灯 O、接挂车 T，功能、键位、状态同步；已改布局不覆盖，恢复默认生效。\n左上四键默认改为大灯、第三人称、气喇叭、第一人称；底部四键默认改为双闪、雨刷、手刹、ACC。\n简约线条图标默认灰色，点亮变色：引擎黄色、近光绿色、远光蓝色、闪远光蓝色、警示灯黄色、接挂车红色；大灯绿色、气喇叭黄色、第一/第三人称蓝色、双闪红色、雨刷绿色、手刹红色、ACC 蓝色。\n左上四键图标缩小，不再挡住文字。\n主题配色取色器改自绘液态玻璃界面，不再用安卓原生旧界面。\n方向盘样式改名：三辐方向盘、四辐方向盘。\n近光灯图标三条光线都朝下斜。",
+      "changelogExe": "同步新版驾驶界面，正式连接时默认布局、图标颜色与取色器一致。\n同步方向盘样式改名。\n同步近光灯图标三条光线朝下斜。",
+      "developer": "NanCypress（二改界面）",
+      "developerShort": "NanCypress",
+      "exe": "https://github.com/lnan1314/nancypress-store/releases/download/v1.0.0/CrystalWheel-glass-1.0.0.exe",
+      "exeFile": "CrystalWheel-glass-1.0.0.exe",
+      "exeSize": 55959170,
+      "featured": true,
+      "getNote": "APK 和 EXE 一起下载：APK 下载完调起系统安装器，EXE 保存到手机 Download 文件夹，正式连接时手机与电脑必须同为 1.0.0 一起用。",
+      "gradient": "linear-gradient(150deg,#123a6d,#1c6dd9 55%,#39b6e8)",
+      "highlights": [
+        "液态玻璃界面：悬浮玻璃控件、连续曲率圆角、果冻回弹动效",
+        "自动挡 PRND 与序列档可切换：前推降档、后拉升档、点空挡回 N",
+        "陀螺仪转向与触摸方向盘两种开法",
+        "160 表底码表、完整灯光控件、可替换的左下六键",
+        "演示模式不用连接电脑也能先摸界面",
+        "配置存在手机本地，重连不用重新设置"
+      ],
+      "icon": "assets/crystalwheel.png",
+      "id": "crystalwheel",
+      "intro": "CrystalWheel 把安卓手机变成电脑游戏的方向盘：手机横屏当方向盘和踏板，电脑端运行接收程序，两个设备在同一局域网配对后就能开。这一版在原项目基础上只重做界面，换成液态玻璃风格，核心连接与控制功能为原作者成果。",
+      "keywords": "方向盘 驾驶 游戏 陀螺仪 模拟 crystal wheel",
+      "kicker": "精选推荐",
+      "name": "CrystalWheel 液态玻璃版",
+      "notes": "【APK】\n左下六键默认改为引擎 E、近光灯 L、远光灯 K、闪远光 J、警示灯 O、接挂车 T，功能、键位、状态同步；已改布局不覆盖，恢复默认生效。\n左上四键默认改为大灯、第三人称、气喇叭、第一人称；底部四键默认改为双闪、雨刷、手刹、ACC。\n简约线条图标默认灰色，点亮变色。\n左上四键图标缩小，不再挡住文字。\n主题配色取色器改自绘液态玻璃界面。\n方向盘样式改名：三辐方向盘、四辐方向盘。\n近光灯图标三条光线都朝下斜。\n【EXE】\n同步新版驾驶界面，正式连接时默认布局、图标颜色与取色器一致。\n同步方向盘样式改名。\n同步近光灯图标三条光线朝下斜。",
+      "openSource": "原作者：AAA斯堪尼亚重卡朱师傅。原项目：https://github.com/Zrx66688/CrystalWheel（MIT 开源）。本版只改 UI，核心功能归原作者所有。",
+      "order": 1,
+      "packageName": "com.pocketwheel.app",
+      "screenshots": [
+        {
+          "cap": "横屏就是方向盘",
+          "img": "assets/shots/demo.jpg",
+          "sub": "演示模式 · 仪表、挡位与灯光一目了然"
+        },
+        {
+          "cap": "陀螺仪转向",
+          "img": "assets/shots/gyro.jpg",
+          "sub": "把手机当方向盘转，踏板在两侧"
+        },
+        {
+          "cap": "手感设置",
+          "img": "assets/shots/settings.jpg",
+          "sub": "转向、踏板、配色，调整即时生效"
+        },
+        {
+          "cap": "可替换按键",
+          "img": "assets/shots/keypicker.jpg",
+          "sub": "左下六键自己定"
+        },
+        {
+          "cap": "配对连接",
+          "img": "assets/shots/pairing.jpg",
+          "sub": "Wi-Fi 局域网或 USB，演示模式免连接"
         }
-    },
-    "name": "NanCypress 软件发布",
-    "store": {
-        "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.19.apk",
-        "apkFile": "NanCypress-Store-0.1.19.apk",
-        "apkSize": 1362011,
-        "changelogApk": "默认更新地址指向正式网站的国内 CDN 镜像（jsDelivr），读取失败自动备选原站（GitHub Pages），两级都失败用内置版本兜底、不假报最新；旧占位地址自动换成新默认。",
-        "id": "store",
-        "name": "NC Store",
-        "notes": "【APK】\n默认更新地址指向正式网站的国内 CDN 镜像（jsDelivr），读取失败自动备选原站（GitHub Pages），两级都失败用内置版本兜底、不假报最新；旧占位地址自动换成新默认。",
-        "version": "0.1.19"
-    },
-    "updatedAt": "2026-12-29"
+      ],
+      "short": "CrystalWheel",
+      "sourceUrl": "https://github.com/Zrx66688/CrystalWheel",
+      "status": "正式版",
+      "subtitle": "手机变电脑游戏方向盘",
+      "tagline": "把手机横过来，就是一台方向盘。液态玻璃界面，自动挡和序列档都能开。",
+      "version": "1.0.0"
+    }
+  },
+  "name": "NanCypress 软件发布",
+  "store": {
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.21.apk",
+    "apkFile": "NanCypress-Store-0.1.21.apk",
+    "apkSize": 190098,
+    "changelogApk": "商店不内置任何软件，App 列表、详情、版本和下载全部从 GitHub 清单获取（国内 CDN 镜像优先、原站备选）；读不到清单显示读取失败界面和重试按钮，不用内置数据冒充列表；删除只装内置手机版入口，商店安装包明显变小。\n「我的」页改微信「我」式浅色液态玻璃布局：顶部左侧头像、右侧昵称、简介行和状态胶囊，下面一列入口（我的下载、已安装、检查更新、关于 NC Store、设置）；底部 dock 第四个标签改名「我的」人像图标；「我的」页面固定一屏不能上下滑动。\n资料是用户自己的可自定义：默认通用占位头像和未设置昵称，点头像从相册选图、昵称简介状态可编辑，存本机重启保留，可恢复默认；开发者 GitHub 和网站链接与用户资料分开。\n完整设置页：资料、更新清单地址（显示当前、可保存并手动检查更新）、下载保存位置说明、关于 NC Store、恢复默认；设置页 dock 隐藏、返回正常。\nCrystalWheel 获取/更新仍是 APK 和 EXE 一起从 GitHub 下载。\n「我的」页最下方纯文字居中显示商店版本号（不要框），点一下检测版本：有新版显示新版本号和更新入口，已是最新显示提示，读不到显示失败重试。",
+    "icon": "assets/nc-store.png",
+    "id": "store",
+    "name": "NC Store",
+    "notes": "【APK】\n商店不内置任何软件，App 列表、详情、版本和下载全部从 GitHub 清单获取（国内 CDN 镜像优先、原站备选）；读不到清单显示读取失败界面和重试按钮，不用内置数据冒充列表；删除只装内置手机版入口，商店安装包明显变小。\n「我的」页改微信「我」式浅色液态玻璃布局：顶部左侧头像、右侧昵称、简介行和状态胶囊，下面一列入口（我的下载、已安装、检查更新、关于 NC Store、设置）；底部 dock 第四个标签改名「我的」人像图标；「我的」页面固定一屏不能上下滑动。\n资料是用户自己的可自定义：默认通用占位头像和未设置昵称，点头像从相册选图、昵称简介状态可编辑，存本机重启保留，可恢复默认；开发者 GitHub 和网站链接与用户资料分开。\n完整设置页：资料、更新清单地址（显示当前、可保存并手动检查更新）、下载保存位置说明、关于 NC Store、恢复默认；设置页 dock 隐藏、返回正常。\nCrystalWheel 获取/更新仍是 APK 和 EXE 一起从 GitHub 下载。\n「我的」页最下方纯文字居中显示商店版本号（不要框），点一下检测版本：有新版显示新版本号和更新入口，已是最新显示提示，读不到显示失败重试。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "subtitle": "手机商店，读 GitHub 清单下载和更新",
+    "version": "0.1.21"
+  },
+  "updatedAt": "2026-12-29"
 }

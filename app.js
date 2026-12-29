@@ -1,4 +1,6 @@
 'use strict';
+/* 网站 App 列表动态读 manifest.json 的 apps（对象或数组），
+   以后往清单加软件，网站自动显示，不用改代码。store 单独一张卡。 */
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function fmtSize(n) {
   n = Number(n);
@@ -17,27 +19,54 @@ function logHtml(info) {
   if (!parts.length && (info.notes || info.changelog)) parts.push(esc(info.notes || info.changelog));
   return parts.length ? '<div class="log">' + parts.join('\n') + '</div>' : '';
 }
-function card(info, icon, sub) {
+function shotsHtml(info) {
+  const shots = info.screenshots || info.shots || [];
+  if (!Array.isArray(shots) || !shots.length) return '';
+  return '<div class="shots">' + shots.map(sh => {
+    const img = typeof sh === 'string' ? sh : (sh.img || sh.url || sh.src || '');
+    const cap = typeof sh === 'string' ? '' : (sh.cap || sh.title || '');
+    return img ? '<figure><img src="' + esc(fixUrl(img)) + '" alt="' + esc(cap) +
+      '"><figcaption>' + esc(cap) + '</figcaption></figure>' : '';
+  }).join('') + '</div>';
+}
+function card(info) {
+  const icon = info.icon || info.iconUrl || 'assets/nc-store.png';
+  const sub = info.subtitle || info.sub || info.tagline || '';
   return '<article class="app-card glass"><div class="app-head">' +
-    '<img src="' + icon + '" alt="">' +
+    '<img src="' + esc(fixUrl(icon)) + '" alt="">' +
     '<div><h3>' + esc(info.name) + '</h3><p>' + esc(sub) + '</p></div>' +
     '<div class="ver">' + esc(info.version) + '</div></div>' +
+    (info.intro ? '<p class="muted">' + esc(info.intro) + '</p>' : '') +
+    shotsHtml(info) +
     '<div class="downloads">' +
     (info.apk ? '<a class="btn" href="' + esc(fixUrl(info.apk)) + '">下载 APK</a><span class="size">' + esc(info.apkFile || '') + ' · ' + fmtSize(info.apkSize) + '</span>' : '') +
     (info.exe ? '<a class="btn exe" href="' + esc(fixUrl(info.exe)) + '">下载 EXE</a><span class="size">' + esc(info.exeFile || '') + ' · ' + fmtSize(info.exeSize) + ' · EXE 走 GitHub Releases，国内下载可能慢</span>' : '') +
-    '</div>' + logHtml(info) + '</article>';
+    '</div>' + logHtml(info) +
+    (info.openSource ? '<p class="muted">' + esc(info.openSource) + '</p>' : '') +
+    '</article>';
+}
+function manifestApps(m) {
+  if (!m || !m.apps) return [];
+  const list = Array.isArray(m.apps)
+    ? m.apps.filter(a => a && a.id)
+    : Object.keys(m.apps).map(id => Object.assign({ id }, m.apps[id]));
+  return list.sort((a, b) =>
+    ((b.featured ? 1 : 0) - (a.featured ? 1 : 0)) ||
+    ((a.order == null ? 999 : a.order) - (b.order == null ? 999 : b.order)));
 }
 fetch('manifest.json', { cache: 'no-cache' })
   .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
   .then(m => {
-    const cw = m.apps && m.apps.crystalwheel;
-    document.getElementById('heroMeta').textContent = cw
-      ? '最新版 ' + cw.version + ' · APK ' + fmtSize(cw.apkSize) + ' · EXE ' + fmtSize(cw.exeSize) : '';
+    const apps = manifestApps(m);
+    const hero = apps[0];
+    document.getElementById('heroMeta').textContent = hero
+      ? '最新版 ' + hero.version + ' · APK ' + fmtSize(hero.apkSize) +
+        (hero.exeSize ? ' · EXE ' + fmtSize(hero.exeSize) : '') : '';
     document.getElementById('apps').innerHTML =
-      (cw ? card(cw, 'assets/crystalwheel.png', '手机变电脑游戏方向盘') : '') +
-      (m.store ? card(m.store, 'assets/nc-store.png', '手机商店，读本站清单下载和更新') : '');
+      apps.map(card).join('') +
+      (m.store ? card(m.store) : '');
     document.getElementById('foot').textContent =
-      '清单更新于 ' + (m.updatedAt || '') + ' · NC Store 读取本站 manifest.json 检查更新。';
+      '清单更新于 ' + (m.updatedAt || '') + ' · NC Store 读取本站 manifest.json 检查更新，App 列表与商店同步。';
   })
   .catch(e => {
     document.getElementById('apps').innerHTML =
