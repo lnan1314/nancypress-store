@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.34.apk",
-    "apkFile": "NanCypress-Store-0.1.34.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.35.apk",
+    "apkFile": "NanCypress-Store-0.1.35.apk",
     "apkSize": 198290,
-    "changelogApk": "详情页按 iOS App Store 重排：图标 118、名称 22 加粗、副标题灰色、获取键浅灰胶囊蓝字 72×32；信息行横向小字细分隔线、无大白卡框；截图纯截图圆角横滑无说明卡；介绍/亮点/版本说明 iOS 字号层级与分隔线。今日页与 App 列表同步收紧：白卡、列表图标 62、细分隔线，内容区干净白底浅灰。返回键 iOS 26 玻璃圆钮 44、深色 chevron；获取/返回/搜索/dock/弹窗按钮全部原库 lg-button/lg-segmented 玻璃折射，卡片 lg-panel，磨砂度滑杆 lg-slider 实时改变玻璃 blur 与透明度，GUI 页加玻璃预览区，保存重启保留；GUI 诊断行删除只留日志。",
+    "changelogApk": "dock 重影修复：折射回原库薄边参数、透镜恢复白透镜单层渲染，图标文字不再双层拉歪，胶囊与搜索钮同高 62。GPU 合成优化：删嵌套合成层与卡片 clip-path/contain/isolation，动画只 transform/opacity，玻璃模糊 GPU 合成，精选/亮点卡圆角裁切干净。按钮文字对比度全面修复：主按钮蓝底白字、次按钮浅灰底蓝字、获取键浅底蓝字，禁用态可见，弹窗与页面按钮无白字白底。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n详情页按 iOS App Store 重排：图标 118、名称 22 加粗、副标题灰色、获取键浅灰胶囊蓝字 72×32；信息行横向小字细分隔线、无大白卡框；截图纯截图圆角横滑无说明卡；介绍/亮点/版本说明 iOS 字号层级与分隔线。今日页与 App 列表同步收紧：白卡、列表图标 62、细分隔线，内容区干净白底浅灰。返回键 iOS 26 玻璃圆钮 44、深色 chevron；获取/返回/搜索/dock/弹窗按钮全部原库 lg-button/lg-segmented 玻璃折射，卡片 lg-panel，磨砂度滑杆 lg-slider 实时改变玻璃 blur 与透明度，GUI 页加玻璃预览区，保存重启保留；GUI 诊断行删除只留日志。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\ndock 重影修复：折射回原库薄边参数、透镜恢复白透镜单层渲染，图标文字不再双层拉歪，胶囊与搜索钮同高 62。GPU 合成优化：删嵌套合成层与卡片 clip-path/contain/isolation，动画只 transform/opacity，玻璃模糊 GPU 合成，精选/亮点卡圆角裁切干净。按钮文字对比度全面修复：主按钮蓝底白字、次按钮浅灰底蓝字、获取键浅底蓝字，禁用态可见，弹窗与页面按钮无白字白底。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.34"
+    "version": "0.1.35"
   },
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2026-12-29T23:15:13+08:00"
 }
