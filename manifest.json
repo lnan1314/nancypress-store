@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.23.apk",
-    "apkFile": "NanCypress-Store-0.1.23.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.24.apk",
+    "apkFile": "NanCypress-Store-0.1.24.apk",
     "apkSize": 186002,
-    "changelogApk": "修复页面切换重影错位：旧页立即隐藏，只显示当前一页。\n详情页、设置页全屏不透明背景盖住下层，介绍/亮点/版本说明顺序排布不重叠。\n弹窗打开时隐藏 dock，不与 dock 和版本号重叠。\n图标截图显示修复：清单旧缓存缺图片字段时按仓库路径补真实图标截图，读取清单绕过 CDN 旧缓存。",
+    "changelogApk": "修复版本检测误报最新：清单镜像与原站两个地址都读，取版本较新的清单为准。\n检测商店版本同样按较新清单对比，有新版能正常提示更新。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n修复页面切换重影错位：旧页立即隐藏，只显示当前一页。\n详情页、设置页全屏不透明背景盖住下层，介绍/亮点/版本说明顺序排布不重叠。\n弹窗打开时隐藏 dock，不与 dock 和版本号重叠。\n图标截图显示修复：清单旧缓存缺图片字段时按仓库路径补真实图标截图，读取清单绕过 CDN 旧缓存。",
+    "notes": "【APK】\n修复版本检测误报最新：清单镜像与原站两个地址都读，取版本较新的清单为准。\n检测商店版本同样按较新清单对比，有新版能正常提示更新。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.23"
+    "version": "0.1.24"
   },
   "updatedAt": "2026-12-29"
 }
