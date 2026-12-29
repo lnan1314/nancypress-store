@@ -26,8 +26,7 @@ function shotsHtml(info) {
   return '<div class="shots">' + shots.map(sh => {
     const img = typeof sh === 'string' ? sh : (sh.img || sh.url || sh.src || '');
     const cap = typeof sh === 'string' ? '' : (sh.cap || sh.title || '');
-    return img ? '<figure><img src="' + esc(fixUrl(img)) + '" alt="">' +
-      '<figcaption>' + esc(cap) + '</figcaption></figure>' : '';
+    return img ? '<figure><img src="' + esc(fixUrl(img)) + '" alt=""></figure>' : '';
   }).join('') + '</div>';
 }
 function card(info) {

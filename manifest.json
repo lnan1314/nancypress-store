@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.33.apk",
-    "apkFile": "NanCypress-Store-0.1.33.apk",
-    "apkSize": 194194,
-    "changelogApk": "所有底部弹窗按 iOS sheet 重做：全屏黑色遮罩压暗下层，弹窗高不透明实色玻璃底、文字高对比可读、顶部 grabber、圆角 28、滑入动画；点遮罩关闭，弹窗时 dock 与搜索钮隐藏，键盘弹出时弹窗上移不被盖。dock 折射按 liquidglass.dev 文档重接：--lg-surface 透明、去掉自加模糊、光学参数按文档范围，透镜折射可见。",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.34.apk",
+    "apkFile": "NanCypress-Store-0.1.34.apk",
+    "apkSize": 198290,
+    "changelogApk": "详情页按 iOS App Store 重排：图标 118、名称 22 加粗、副标题灰色、获取键浅灰胶囊蓝字 72×32；信息行横向小字细分隔线、无大白卡框；截图纯截图圆角横滑无说明卡；介绍/亮点/版本说明 iOS 字号层级与分隔线。今日页与 App 列表同步收紧：白卡、列表图标 62、细分隔线，内容区干净白底浅灰。返回键 iOS 26 玻璃圆钮 44、深色 chevron；获取/返回/搜索/dock/弹窗按钮全部原库 lg-button/lg-segmented 玻璃折射，卡片 lg-panel，磨砂度滑杆 lg-slider 实时改变玻璃 blur 与透明度，GUI 页加玻璃预览区，保存重启保留；GUI 诊断行删除只留日志。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n所有底部弹窗按 iOS sheet 重做：全屏黑色遮罩压暗下层，弹窗高不透明实色玻璃底、文字高对比可读、顶部 grabber、圆角 28、滑入动画；点遮罩关闭，弹窗时 dock 与搜索钮隐藏，键盘弹出时弹窗上移不被盖。dock 折射按 liquidglass.dev 文档重接：--lg-surface 透明、去掉自加模糊、光学参数按文档范围，透镜折射可见。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n详情页按 iOS App Store 重排：图标 118、名称 22 加粗、副标题灰色、获取键浅灰胶囊蓝字 72×32；信息行横向小字细分隔线、无大白卡框；截图纯截图圆角横滑无说明卡；介绍/亮点/版本说明 iOS 字号层级与分隔线。今日页与 App 列表同步收紧：白卡、列表图标 62、细分隔线，内容区干净白底浅灰。返回键 iOS 26 玻璃圆钮 44、深色 chevron；获取/返回/搜索/dock/弹窗按钮全部原库 lg-button/lg-segmented 玻璃折射，卡片 lg-panel，磨砂度滑杆 lg-slider 实时改变玻璃 blur 与透明度，GUI 页加玻璃预览区，保存重启保留；GUI 诊断行删除只留日志。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.33"
+    "version": "0.1.34"
   },
   "updatedAt": "2026-12-29"
 }
