@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.24.apk",
-    "apkFile": "NanCypress-Store-0.1.24.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.25.apk",
+    "apkFile": "NanCypress-Store-0.1.25.apk",
     "apkSize": 186002,
-    "changelogApk": "修复版本检测误报最新：清单镜像与原站两个地址都读，取版本较新的清单为准。\n检测商店版本同样按较新清单对比，有新版能正常提示更新。",
+    "changelogApk": "修复详情页截图卡片：整卡统一苹果圆角、图片和说明区都在圆角内裁切，不再方角外露拼贴。\n说明区改浅玻璃底深色字，标题副标题清楚可读。\n网站截图卡片同步修复。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n修复版本检测误报最新：清单镜像与原站两个地址都读，取版本较新的清单为准。\n检测商店版本同样按较新清单对比，有新版能正常提示更新。",
+    "notes": "【APK】\n修复详情页截图卡片：整卡统一苹果圆角、图片和说明区都在圆角内裁切，不再方角外露拼贴。\n说明区改浅玻璃底深色字，标题副标题清楚可读。\n网站截图卡片同步修复。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.24"
+    "version": "0.1.25"
   },
   "updatedAt": "2026-12-29"
 }
