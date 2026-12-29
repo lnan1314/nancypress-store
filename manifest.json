@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.25.apk",
-    "apkFile": "NanCypress-Store-0.1.25.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.26.apk",
+    "apkFile": "NanCypress-Store-0.1.26.apk",
     "apkSize": 186002,
-    "changelogApk": "修复详情页截图卡片：整卡统一苹果圆角、图片和说明区都在圆角内裁切，不再方角外露拼贴。\n说明区改浅玻璃底深色字，标题副标题清楚可读。\n网站截图卡片同步修复。",
+    "changelogApk": "界面改用原生组件：按钮、卡片、列表行、弹层、返回键换 liquidglass.dev 原生 lg-button/lg-panel 与 Glass HQ 列表行样式，dock 仍原生 lg-segmented；删对应自造 UI。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n修复详情页截图卡片：整卡统一苹果圆角、图片和说明区都在圆角内裁切，不再方角外露拼贴。\n说明区改浅玻璃底深色字，标题副标题清楚可读。\n网站截图卡片同步修复。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n界面改用原生组件：按钮、卡片、列表行、弹层、返回键换 liquidglass.dev 原生 lg-button/lg-panel 与 Glass HQ 列表行样式，dock 仍原生 lg-segmented；删对应自造 UI。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.25"
+    "version": "0.1.26"
   },
   "updatedAt": "2026-12-29"
 }
