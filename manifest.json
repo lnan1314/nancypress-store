@@ -359,16 +359,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.47.apk",
-    "apkFile": "NanCypress-Store-0.1.47.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.48.apk",
+    "apkFile": "NanCypress-Store-0.1.48.apk",
     "apkSize": 218770,
-    "changelogApk": "补齐流体云/实时活动声明：新增 POST_PROMOTED_NOTIFICATIONS 权限，系统通知设置里会出现「流体云显示实时活动」开关。\n下载通知按 Live Updates 资格核对：ongoing、标题、ProgressStyle 进度、胶囊百分比、软件图标，下载时流体云一边图标一边百分比。\n设置里新增「流体云/实时活动」入口，点击直达系统授权页。",
+    "changelogApk": "修复分段下载续传对不上就失败停住：下载请求禁用压缩，分段对不上自动删掉当前段残数据、整段重新下载，多次失败才提示。\n下载失败提示说人话，不再显示原始异常码。\n下载页状态与大小一行显示，不再换行挤压。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n补齐流体云/实时活动声明：新增 POST_PROMOTED_NOTIFICATIONS 权限，系统通知设置里会出现「流体云显示实时活动」开关。\n下载通知按 Live Updates 资格核对：ongoing、标题、ProgressStyle 进度、胶囊百分比、软件图标，下载时流体云一边图标一边百分比。\n设置里新增「流体云/实时活动」入口，点击直达系统授权页。",
+    "notes": "【APK】\n修复分段下载续传对不上就失败停住：下载请求禁用压缩，分段对不上自动删掉当前段残数据、整段重新下载，多次失败才提示。\n下载失败提示说人话，不再显示原始异常码。\n下载页状态与大小一行显示，不再换行挤压。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.47"
+    "version": "0.1.48"
   },
-  "updatedAt": "2026-12-30 00:22"
+  "updatedAt": "2026-12-30 00:26"
 }
