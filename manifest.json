@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.27.apk",
-    "apkFile": "NanCypress-Store-0.1.27.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.29.apk",
+    "apkFile": "NanCypress-Store-0.1.29.apk",
     "apkSize": 190098,
-    "changelogApk": "全 iOS UI：原生组件全保留，自造部分按 iOS App Store 规范对齐（大标题、卡片圆角、列表行高、图标、间距、字体颜色）；获取按钮改 72×32 单层胶囊；dock iOS 悬浮胶囊白色透镜。帧率优化：滚动/拖动时暂停折射与模糊、静止恢复，背景光晕去滤镜，模糊半径降档，dock 拖动不切页，搜索玻璃懒加载，图片异步解码。设置页新增玻璃磨砂度滑杆，实时调 dock/卡片/弹窗模糊与透明度，存本地。",
+    "changelogApk": "设置一级列表加一项「GUI」，与「通用设置」并列；玻璃磨砂度滑杆移入 GUI 二级页，只留一处；通用设置保留清单地址、恢复默认资料、关于。二级返回一级、一级返回我的。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n全 iOS UI：原生组件全保留，自造部分按 iOS App Store 规范对齐（大标题、卡片圆角、列表行高、图标、间距、字体颜色）；获取按钮改 72×32 单层胶囊；dock iOS 悬浮胶囊白色透镜。帧率优化：滚动/拖动时暂停折射与模糊、静止恢复，背景光晕去滤镜，模糊半径降档，dock 拖动不切页，搜索玻璃懒加载，图片异步解码。设置页新增玻璃磨砂度滑杆，实时调 dock/卡片/弹窗模糊与透明度，存本地。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n设置一级列表加一项「GUI」，与「通用设置」并列；玻璃磨砂度滑杆移入 GUI 二级页，只留一处；通用设置保留清单地址、恢复默认资料、关于。二级返回一级、一级返回我的。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.27"
+    "version": "0.1.29"
   },
   "updatedAt": "2026-12-29"
 }
