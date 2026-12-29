@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.38.apk",
-    "apkFile": "NanCypress-Store-0.1.38.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.40.apk",
+    "apkFile": "NanCypress-Store-0.1.40.apk",
     "apkSize": 198290,
-    "changelogApk": "按钮按压反馈加强（均匀缩放+底色加深+果冻回弹）；返回键修复不丢失；列表行整行灰色高亮。",
+    "changelogApk": "删除全部遮罩层，返回键/搜索钮外圈加液态玻璃折射边环。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n全部按钮按压反馈加强：均匀缩放 scale(.92)、底色加深、果冻回弹；返回键修复丢失，详情/设置各页始终可见；列表行与资料卡整行灰色高亮，无蓝色残留。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n删除全部遮罩层（顶部遮罩、返回键后衬遮罩、背景蒙层），只保留弹窗打开时压暗；返回键与搜索钮外圈加液态玻璃折射边环，靠自身折射与内容分开。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.38"
+    "version": "0.1.40"
   },
-  "updatedAt": "2026-12-29T23:28:00+08:00"
+  "updatedAt": "2026-12-29T23:29:00+08:00"
 }
