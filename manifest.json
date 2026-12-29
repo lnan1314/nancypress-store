@@ -26,91 +26,91 @@
    ],
    "exeParts": [
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part1",
-     "sha256": "3f3c33e6f9168b4087dbd60692757eb2d01490073058646f6e42b85f177f07ec",
+     "file": "CrystalWheel-glass-1.0.1.exe.part1",
+     "sha256": "0c42620a99cfc1ef986caba1c7d22d9de1cae3c3f1dd7d4da7fead1a47fddc0e",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part1"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part1"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part2",
-     "sha256": "688a3237351aef84f9aef5eaebf1339a8630889381acb6ab671a90f9d6f9186b",
+     "file": "CrystalWheel-glass-1.0.1.exe.part2",
+     "sha256": "90b74ea307fd066b02db19ab1a4e0645d3aa4be236b5ef6e4631b90d917f1f88",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part2"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part2"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part3",
-     "sha256": "07f2dde0c11812f3a665963468d3baa8b7268b74d2e78667a1643742f47fdbf9",
+     "file": "CrystalWheel-glass-1.0.1.exe.part3",
+     "sha256": "5d1eff3695bdeb06172efd4e090662971a964f8df981a08d1dcb281439a22101",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part3"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part3"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part4",
-     "sha256": "c27f3fcc1ae9f1150c472afe68cdd7e570cd6dc599be382f97c9842a5e14594c",
+     "file": "CrystalWheel-glass-1.0.1.exe.part4",
+     "sha256": "3e66660e2a3db5dc1695c597cf1c86367f51e98717344defff245b7394b466e3",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part4"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part4"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part5",
-     "sha256": "b6916a55bbe325734cd37e6e1dc12a21931b47bb77bf4fd0e13e8dee8e7ceda3",
+     "file": "CrystalWheel-glass-1.0.1.exe.part5",
+     "sha256": "aa4c764acdd20e21ad9c7b7661d7f23499cb0a4a983128974120c71042f39ca8",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part5"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part5"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part6",
-     "sha256": "43c34b5fde3b890a4c76a47992a2084b7cd8b5c53c1e2c1958c835173e33cfa7",
+     "file": "CrystalWheel-glass-1.0.1.exe.part6",
+     "sha256": "451ee9eece6cffc5f6d61b515fc7759adc8f87727934dec76d56c85e2778de3d",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part6"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part6"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part7",
-     "sha256": "6730d62c81c8a2098b5903e5dc9d90691735ab2ba0e724caa8ad0160ef441433",
+     "file": "CrystalWheel-glass-1.0.1.exe.part7",
+     "sha256": "dd09a462a9c1f124753d96fb4196d2746c978340975e18207be2f30f66e495b3",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part7"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part7"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part8",
-     "sha256": "faae9dd4d1077351836193a9f8e42a4b38ae51bc3adced3574321eeed2439fbd",
+     "file": "CrystalWheel-glass-1.0.1.exe.part8",
+     "sha256": "72dc7234c3ca2a1faa5cd449192c247e94adf8e61500b02091212b9582e992d9",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part8"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part8"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part9",
-     "sha256": "9f77be60ff556b2e110a0700d63f85d1e9fcd3f0f3aa766bedddb565ecb45ee1",
+     "file": "CrystalWheel-glass-1.0.1.exe.part9",
+     "sha256": "e66ba89d2ac34c6f7b54675bbe18c18ea89262bacd02a5737fab5f5d3189b2b2",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part9"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part9"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part10",
-     "sha256": "edebc81f2f11f97a6692b4704bb61b91d8c2805d066256556c0a3cfd4b91377e",
+     "file": "CrystalWheel-glass-1.0.1.exe.part10",
+     "sha256": "43b34768c26400c6d01772a41c72e1e66ce911f8a86f2b0ce7db9468fe8af795",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part10"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part10"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part11",
-     "sha256": "3658732b742e32d8a354b7be4b65edce2c921939d5a826de2e3298c05ecf0dff",
+     "file": "CrystalWheel-glass-1.0.1.exe.part11",
+     "sha256": "f3896358c6627ce527027ea5b5dbfd9225cbf9a4dde4dc70b5eb2d7f101c2e5d",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part11"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part11"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part12",
-     "sha256": "32c43b192a9e0232b71e2f655ebfb394ba3d52d4de5aab56db1e354a1869bce6",
+     "file": "CrystalWheel-glass-1.0.1.exe.part12",
+     "sha256": "0b1584b7a2f76cd2b1ff07b0b943b98d5fc95672eaf5ace900b206bdb1731b93",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part12"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part12"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part13",
-     "sha256": "808dfe6baa5787d81075983688d203f51e12266aeb4e0ecf415265fa42b58509",
+     "file": "CrystalWheel-glass-1.0.1.exe.part13",
+     "sha256": "699b73eef0c60ab58d41c8b20b4d62d5e294dcb7712d13dc89bfa93118b32731",
      "size": 4000000,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part13"
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part13"
     },
     {
-     "file": "CrystalWheel-glass-1.0.0.exe.part14",
-     "sha256": "78d41c93a05b61245af599597e2244073aa9cfefd7e833aa277520e036a03508",
-     "size": 3959170,
-     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.0.exe.part14"
+     "file": "CrystalWheel-glass-1.0.1.exe.part14",
+     "sha256": "8de9df0baf8483b56dfe557384cb12dbb0736d8991f9002f84629b2ee7a9f1d5",
+     "size": 3964342,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part14"
     }
    ],
-   "exeSha256": "837ebd78fad9375291fd35d3345ae639b6ff16c44bf41a503146e2e243d2cdbe",
+   "exeSha256": "970df44346f2409fe7d36c49304d760d977a1a1d94924340bb08641ec0a74b2d",
    "exeSize": 55964342,
    "featured": true,
    "getNote": "APK 和 EXE 一起下载：APK 下载完调起系统安装器，EXE 保存到手机 Download 文件夹，正式连接时手机与电脑必须同为 1.0.1 一起用。",
@@ -468,26 +468,26 @@
  ],
  "name": "NanCypress 软件发布",
  "store": {
-  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
-  "apkFile": "NanCypress-Store-0.1.60.apk",
+  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
+  "apkFile": "NanCypress-Store-0.1.61.apk",
   "apkMirrors": [
-   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
-   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
-   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
-   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
-   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
-   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.60.apk"
+   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
+   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
+   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
+   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
+   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.61.apk"
   ],
-  "apkSize": 210578,
-  "changelogApk": "下载改多线路一起下：分段包 6 段并行、不同镜像分流，单文件大包多连接分片并行，进度合并显示。\n暂停、断点续传和完整性校验不变，流体云百分比与下载页进度同源。",
-  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.60",
+  "apkSize": 214674,
+  "changelogApk": "修复 CrystalWheel 1.0.1 电脑端 EXE 下载失败：EXE 分段换成 1.0.1 的 14 段走国内镜像。\n商店新增分段一致性校验，清单里若是旧版本残留段整组弃用、回退单链，不再拿旧段拼新文件。",
+  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.61",
   "id": "store",
   "name": "NC Store",
-  "notes": "【APK】\n下载改多线路一起下：分段包 6 段并行、不同镜像分流，单文件大包多连接分片并行，进度合并显示。\n暂停、断点续传和完整性校验不变，流体云百分比与下载页进度同源。",
+  "notes": "【APK】\n修复 CrystalWheel 1.0.1 电脑端 EXE 下载失败：EXE 分段换成 1.0.1 的 14 段走国内镜像。\n商店新增分段一致性校验，清单里若是旧版本残留段整组弃用、回退单链，不再拿旧段拼新文件。",
   "subtitle": "手机商店，读 GitHub 清单下载和更新",
-  "version": "0.1.60"
+  "version": "0.1.61"
  },
- "updatedAt": "2026-12-30T01:22:38+08:00",
+ "updatedAt": "2026-12-30T01:28:15+08:00",
  "website": "https://lnan1314.github.io/nancypress-store/",
  "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }
