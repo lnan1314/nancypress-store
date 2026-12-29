@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.26.apk",
-    "apkFile": "NanCypress-Store-0.1.26.apk",
-    "apkSize": 186002,
-    "changelogApk": "界面改用原生组件：按钮、卡片、列表行、弹层、返回键换 liquidglass.dev 原生 lg-button/lg-panel 与 Glass HQ 列表行样式，dock 仍原生 lg-segmented；删对应自造 UI。",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.27.apk",
+    "apkFile": "NanCypress-Store-0.1.27.apk",
+    "apkSize": 190098,
+    "changelogApk": "全 iOS UI：原生组件全保留，自造部分按 iOS App Store 规范对齐（大标题、卡片圆角、列表行高、图标、间距、字体颜色）；获取按钮改 72×32 单层胶囊；dock iOS 悬浮胶囊白色透镜。帧率优化：滚动/拖动时暂停折射与模糊、静止恢复，背景光晕去滤镜，模糊半径降档，dock 拖动不切页，搜索玻璃懒加载，图片异步解码。设置页新增玻璃磨砂度滑杆，实时调 dock/卡片/弹窗模糊与透明度，存本地。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n界面改用原生组件：按钮、卡片、列表行、弹层、返回键换 liquidglass.dev 原生 lg-button/lg-panel 与 Glass HQ 列表行样式，dock 仍原生 lg-segmented；删对应自造 UI。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n全 iOS UI：原生组件全保留，自造部分按 iOS App Store 规范对齐（大标题、卡片圆角、列表行高、图标、间距、字体颜色）；获取按钮改 72×32 单层胶囊；dock iOS 悬浮胶囊白色透镜。帧率优化：滚动/拖动时暂停折射与模糊、静止恢复，背景光晕去滤镜，模糊半径降档，dock 拖动不切页，搜索玻璃懒加载，图片异步解码。设置页新增玻璃磨砂度滑杆，实时调 dock/卡片/弹窗模糊与透明度，存本地。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.26"
+    "version": "0.1.27"
   },
   "updatedAt": "2026-12-29"
 }
