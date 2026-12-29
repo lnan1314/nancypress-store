@@ -113,7 +113,7 @@
    "exeSha256": "970df44346f2409fe7d36c49304d760d977a1a1d94924340bb08641ec0a74b2d",
    "exeSize": 55964342,
    "featured": true,
-   "getNote": "APK 和 EXE 一起下载：APK 下载完调起系统安装器，EXE 保存到手机 Download 文件夹，正式连接时手机与电脑必须同为 1.0.1 一起用。",
+   "getNote": "APK 和 EXE 分开下载，点哪个下哪个：APK 下载完调起系统安装器，EXE 保存到手机 Download 文件夹，正式连接时手机与电脑必须同为 1.0.1 一起用。",
    "gradient": "linear-gradient(150deg,#123a6d,#1c6dd9 55%,#39b6e8)",
    "highlights": [
     "液态玻璃界面：悬浮玻璃控件、连续曲率圆角、果冻回弹动效",
@@ -468,26 +468,26 @@
  ],
  "name": "NanCypress 软件发布",
  "store": {
-  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
-  "apkFile": "NanCypress-Store-0.1.61.apk",
+  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
+  "apkFile": "NanCypress-Store-0.1.64.apk",
   "apkMirrors": [
-   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
-   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
-   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
-   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
-   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.61.apk",
-   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.61.apk"
+   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
+   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
+   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
+   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
+   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.64.apk"
   ],
   "apkSize": 214674,
-  "changelogApk": "修复 CrystalWheel 1.0.1 电脑端 EXE 下载失败：EXE 分段换成 1.0.1 的 14 段走国内镜像。\n商店新增分段一致性校验，清单里若是旧版本残留段整组弃用、回退单链，不再拿旧段拼新文件。",
-  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.61",
+  "changelogApk": "修复 EXE 下载卡在旧进度：重试/继续时校验任务规格与当前清单一致，不一致清掉旧分段残留按新版重新下载；分段失败自动换镜像无限重试到成功（暂停/取消除外），不报失败卡住。清单地址自动在 GitHub 与国内镜像间竞速选最快，通用设置显示当前自动选择，手动填写改为高级可选。",
+  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.64",
   "id": "store",
   "name": "NC Store",
-  "notes": "【APK】\n修复 CrystalWheel 1.0.1 电脑端 EXE 下载失败：EXE 分段换成 1.0.1 的 14 段走国内镜像。\n商店新增分段一致性校验，清单里若是旧版本残留段整组弃用、回退单链，不再拿旧段拼新文件。",
+  "notes": "【APK】\n修复 EXE 下载卡在旧进度：重试/继续时校验任务规格与当前清单一致，不一致清掉旧分段残留按新版重新下载；分段失败自动换镜像无限重试到成功（暂停/取消除外），不报失败卡住。清单地址自动在 GitHub 与国内镜像间竞速选最快，通用设置显示当前自动选择，手动填写改为高级可选。",
   "subtitle": "手机商店，读 GitHub 清单下载和更新",
-  "version": "0.1.61"
+  "version": "0.1.64"
  },
- "updatedAt": "2026-12-30T01:28:15+08:00",
+ "updatedAt": "2026-12-30T01:33:21+08:00",
  "website": "https://lnan1314.github.io/nancypress-store/",
  "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }
