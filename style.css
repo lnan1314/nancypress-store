@@ -80,3 +80,6 @@ main{padding:calc(env(safe-area-inset-top) + 24px) 20px calc(env(safe-area-inset
 .card{border-radius:22px}
 a{color:#007aff}
 .muted{color:rgba(60,60,67,.6)}
+
+/* 0.1.41 图标铺满 */
+.app-head img{display:block;padding:0;object-fit:cover;background:transparent}
