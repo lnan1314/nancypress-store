@@ -468,26 +468,26 @@
  ],
  "name": "NanCypress 软件发布",
  "store": {
-  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
-  "apkFile": "NanCypress-Store-0.1.59.apk",
+  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
+  "apkFile": "NanCypress-Store-0.1.60.apk",
   "apkMirrors": [
-   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
-   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
-   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
-   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
-   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
-   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.59.apk"
+   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
+   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
+   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
+   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
+   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.60.apk",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.60.apk"
   ],
   "apkSize": 210578,
-  "changelogApk": "修复清单加载卡在骨架屏：多镜像并行竞速、单镜像 3 秒超时，最快成功先显示，不等慢镜像。\n本地缓存上次清单先显示再后台更新，全失败显示重试。",
-  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.59",
+  "changelogApk": "下载改多线路一起下：分段包 6 段并行、不同镜像分流，单文件大包多连接分片并行，进度合并显示。\n暂停、断点续传和完整性校验不变，流体云百分比与下载页进度同源。",
+  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.60",
   "id": "store",
   "name": "NC Store",
-  "notes": "【APK】\n修复清单加载卡在骨架屏：多镜像并行竞速、单镜像 3 秒超时，最快成功先显示，不等慢镜像。\n本地缓存上次清单先显示再后台更新，全失败显示重试。",
+  "notes": "【APK】\n下载改多线路一起下：分段包 6 段并行、不同镜像分流，单文件大包多连接分片并行，进度合并显示。\n暂停、断点续传和完整性校验不变，流体云百分比与下载页进度同源。",
   "subtitle": "手机商店，读 GitHub 清单下载和更新",
-  "version": "0.1.59"
+  "version": "0.1.60"
  },
- "updatedAt": "2026-12-30T01:14:25+08:00",
+ "updatedAt": "2026-12-30T01:22:38+08:00",
  "website": "https://lnan1314.github.io/nancypress-store/",
  "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }
