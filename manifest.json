@@ -359,16 +359,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.54.apk",
-    "apkFile": "NanCypress-Store-0.1.54.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.55.apk",
+    "apkFile": "NanCypress-Store-0.1.55.apk",
     "apkSize": 222866,
-    "changelogApk": "恢复全部 GUI 液态玻璃折射（返回键、获取键、搜索钮、dock 透镜、下载钮、磨砂预览）：去掉 body 上空的 data-lg-backdrop（原库会把纯色背景当背景图复制折射，吃掉真实内容），无已知背景图时走 Chromium backdrop 真折射；dock 白透镜恢复，胶囊曲线与拖动切页不变。新增暗色模式：跟随系统/浅色/深色在 GUI 设置切换并保存，内容区深色卡、文字对比、dock 与玻璃适配深色，磨砂滑杆实时生效。",
+    "changelogApk": "dock 长条背景恢复液态玻璃折射（与搜索钮一致，胶囊曲线不变，拖动切页不变）；修复磨砂滑杆百分比一直显示 50%，拖动实时显示真实值并保存；暗色获取键改为深灰实底亮蓝字，详情/列表/今日对比更清楚。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n恢复全部 GUI 液态玻璃折射（返回键、获取键、搜索钮、dock 透镜、下载钮、磨砂预览）：去掉 body 上空的 data-lg-backdrop（原库会把纯色背景当背景图复制折射，吃掉真实内容），无已知背景图时走 Chromium backdrop 真折射；dock 白透镜恢复，胶囊曲线与拖动切页不变。新增暗色模式：跟随系统/浅色/深色在 GUI 设置切换并保存，内容区深色卡、文字对比、dock 与玻璃适配深色，磨砂滑杆实时生效。",
+    "notes": "【APK】\ndock 长条背景恢复液态玻璃折射（与搜索钮一致，胶囊曲线不变，拖动切页不变）；修复磨砂滑杆百分比一直显示 50%，拖动实时显示真实值并保存；暗色获取键改为深灰实底亮蓝字，详情/列表/今日对比更清楚。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.54"
+    "version": "0.1.55"
   },
-  "updatedAt": "2026-12-30T00:47:26.917015+08:00"
+  "updatedAt": "2026-12-30T00:51:19.789432+08:00"
 }
