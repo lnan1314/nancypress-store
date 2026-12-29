@@ -40,6 +40,7 @@ function card(info) {
     shotsHtml(info) +
     '<div class="downloads">' +
     (info.apk ? '<a class="btn" href="' + esc(fixUrl(info.apk)) + '">下载 APK</a><span class="size">' + esc(info.apkFile || '') + ' · ' + fmtSize(info.apkSize) + '</span>' : '') +
+    (!info.apk && info.apkParts && info.apkParts.length ? '<span class="size">' + esc(info.apkFile || '') + ' · ' + fmtSize(info.apkSize) + ' · 大包分 ' + info.apkParts.length + ' 段，在 NC Store 里点获取自动下载合并安装</span>' : '') +
     (info.exe ? '<a class="btn exe" href="' + esc(fixUrl(info.exe)) + '">下载 EXE</a><span class="size">' + esc(info.exeFile || '') + ' · ' + fmtSize(info.exeSize) + ' · EXE 走 GitHub Releases，国内下载可能慢</span>' : '') +
     '</div>' + logHtml(info) +
     (info.openSource ? '<p class="muted">' + esc(info.openSource) + '</p>' : '') +
