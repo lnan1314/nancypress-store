@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.37.apk",
-    "apkFile": "NanCypress-Store-0.1.37.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.38.apk",
+    "apkFile": "NanCypress-Store-0.1.38.apk",
     "apkSize": 198290,
-    "changelogApk": "清单加载改骨架图：启动先按真实尺寸画今日大卡、App 列表行和详情骨架（灰色圆角块+微光），不显示加载文字；GitHub 清单加载成功后骨架整块替换为真实内容，尺寸一致不闪跳，失败才显示重试。弹窗等全部 lg-button 边缘清理：去掉玻璃面投影与外阴影的灰色描边/曲线残影，圆角裁切干净，高光边只留细白边。详情页获取键改与名称/副标题同列左对齐、紧贴副标题下方，不再悬在中间。全部按钮（含返回键）按压改 iOS 式整体均匀缩放 scale(.96) 加果冻回弹，不再只横向挤压变形。",
+    "changelogApk": "按钮按压反馈加强（均匀缩放+底色加深+果冻回弹）；返回键修复不丢失；列表行整行灰色高亮。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n清单加载改骨架图：启动先按真实尺寸画今日大卡、App 列表行和详情骨架（灰色圆角块+微光），不显示加载文字；GitHub 清单加载成功后骨架整块替换为真实内容，尺寸一致不闪跳，失败才显示重试。弹窗等全部 lg-button 边缘清理：去掉玻璃面投影与外阴影的灰色描边/曲线残影，圆角裁切干净，高光边只留细白边。详情页获取键改与名称/副标题同列左对齐、紧贴副标题下方，不再悬在中间。全部按钮（含返回键）按压改 iOS 式整体均匀缩放 scale(.96) 加果冻回弹，不再只横向挤压变形。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n全部按钮按压反馈加强：均匀缩放 scale(.92)、底色加深、果冻回弹；返回键修复丢失，详情/设置各页始终可见；列表行与资料卡整行灰色高亮，无蓝色残留。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.37"
+    "version": "0.1.38"
   },
-  "updatedAt": "2026-12-29T23:25:13+08:00"
+  "updatedAt": "2026-12-29T23:28:00+08:00"
 }
