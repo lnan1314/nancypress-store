@@ -359,16 +359,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.52.apk",
-    "apkFile": "NanCypress-Store-0.1.52.apk",
-    "apkSize": 218770,
-    "changelogApk": "修复拖动 dock 透镜松手页面不切换：拖动落点吸附后同步切页，点击切换不变。",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.53.apk",
+    "apkFile": "NanCypress-Store-0.1.53.apk",
+    "apkSize": 222866,
+    "changelogApk": "按 liquidglass.dev 文档原写法修复 dock 曲线：去掉自造折射面板叠加，dock 胶囊同尺寸同圆角同曲度；拖动 dock 松手按落点切页真修（同步记录落点、吞掉拖动后误触 click），搜索钮折射不变。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n修复拖动 dock 透镜松手页面不切换：拖动落点吸附后同步切页，点击切换不变。",
+    "notes": "【APK】\n按 liquidglass.dev 文档原写法修复 dock 曲线：去掉自造折射面板叠加，dock 胶囊同尺寸同圆角同曲度；拖动 dock 松手按落点切页真修（同步记录落点、吞掉拖动后误触 click），搜索钮折射不变。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.52"
+    "version": "0.1.53"
   },
-  "updatedAt": "2026-12-30T00:39:13.119218+08:00"
+  "updatedAt": "2026-12-30T00:41:05.644479+08:00"
 }
