@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.22.apk",
-    "apkFile": "NanCypress-Store-0.1.22.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.23.apk",
+    "apkFile": "NanCypress-Store-0.1.23.apk",
     "apkSize": 186002,
-    "changelogApk": "「我的」页简化：只留头像昵称简介（可自定义）、设置一项、最下方纯文字版本号；删掉我的下载、已安装、检查更新、关于等重复入口和多余卡片，旧画面旧代码直接删除。\n版本号完整显示在 dock 上方不被挡住，页面固定一屏不滑动；点版本号只检测 NC Store 商店自身版本，有新版直接下载商店更新，软件更新在各自详情页。\n每个功能只有一个入口：资料编辑点头像/资料，关于和链接只在设置页，恢复默认收进设置页。\n修复主界面截图和图标裂图：图片改完整 CDN 地址，加载失败显示占位渐变不露裂图。\n修复启动闪旧画面：启动先盖同色背景、首帧完成再淡入，版本变化清 WebView 缓存，资源加版本参数。\n上架 MyCarting 卡丁车模拟器液态玻璃版 1.17.22，列表从 GitHub 清单自动显示。",
+    "changelogApk": "修复页面切换重影错位：旧页立即隐藏，只显示当前一页。\n详情页、设置页全屏不透明背景盖住下层，介绍/亮点/版本说明顺序排布不重叠。\n弹窗打开时隐藏 dock，不与 dock 和版本号重叠。\n图标截图显示修复：清单旧缓存缺图片字段时按仓库路径补真实图标截图，读取清单绕过 CDN 旧缓存。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n「我的」页简化：只留头像昵称简介（可自定义）、设置一项、最下方纯文字版本号；删掉我的下载、已安装、检查更新、关于等重复入口和多余卡片，旧画面旧代码直接删除。\n版本号完整显示在 dock 上方不被挡住，页面固定一屏不滑动；点版本号只检测 NC Store 商店自身版本，有新版直接下载商店更新，软件更新在各自详情页。\n每个功能只有一个入口：资料编辑点头像/资料，关于和链接只在设置页，恢复默认收进设置页。\n修复主界面截图和图标裂图：图片改完整 CDN 地址，加载失败显示占位渐变不露裂图。\n修复启动闪旧画面：启动先盖同色背景、首帧完成再淡入，版本变化清 WebView 缓存，资源加版本参数。\n上架 MyCarting 卡丁车模拟器液态玻璃版 1.17.22，列表从 GitHub 清单自动显示。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n修复页面切换重影错位：旧页立即隐藏，只显示当前一页。\n详情页、设置页全屏不透明背景盖住下层，介绍/亮点/版本说明顺序排布不重叠。\n弹窗打开时隐藏 dock，不与 dock 和版本号重叠。\n图标截图显示修复：清单旧缓存缺图片字段时按仓库路径补真实图标截图，读取清单绕过 CDN 旧缓存。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.22"
+    "version": "0.1.23"
   },
   "updatedAt": "2026-12-29"
 }
