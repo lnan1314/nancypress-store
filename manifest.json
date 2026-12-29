@@ -113,7 +113,7 @@
       "exeSha256": "970df44346f2409fe7d36c49304d760d977a1a1d94924340bb08641ec0a74b2d",
       "exeSize": 55964342,
       "featured": true,
-      "getNote": "APK 和 EXE 分开下载，点哪个下哪个：APK 下载完调起系统安装器，EXE 保存到手机 Download 文件夹，正式连接时手机与电脑必须同为 1.0.1 一起用。",
+      "getNote": "点获取后，弹窗里第一个按钮下载 APK、第二个下载 EXE，分开下载、互不影响。",
       "gradient": "linear-gradient(150deg,#123a6d,#1c6dd9 55%,#39b6e8)",
       "highlights": [
         "液态玻璃界面：悬浮玻璃控件、连续曲率圆角、果冻回弹动效",
@@ -468,26 +468,26 @@
   ],
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.66.apk",
-    "apkFile": "NanCypress-Store-0.1.66.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
+    "apkFile": "NanCypress-Store-0.1.67.apk",
     "apkMirrors": [
-      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.66.apk",
-      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.66.apk",
-      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.66.apk",
-      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.66.apk",
-      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.66.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.66.apk"
+      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
+      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
+      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
+      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
+      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.67.apk"
     ],
     "apkSize": 218770,
-    "changelogApk": "CrystalWheel 详情页、今日和 App 列表的获取/打开按钮旁新增「EXE」按钮，装了手机版也能单独下载电脑端 EXE，状态独立、互不影响。",
-    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.66",
+    "changelogApk": "外面只留一个获取/打开按钮，删掉外面的 EXE 按钮；点获取弹窗里第一个按钮下载 APK、第二个下载 EXE，各自独立。已安装显示打开时，详情页留电脑端 EXE 入口，点开同一个弹窗下载。",
+    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.67",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\nCrystalWheel 详情页、今日和 App 列表的获取/打开按钮旁新增「EXE」按钮，装了手机版也能单独下载电脑端 EXE，状态独立、互不影响。",
+    "notes": "【APK】\n外面只留一个获取/打开按钮，删掉外面的 EXE 按钮；点获取弹窗里第一个按钮下载 APK、第二个下载 EXE，各自独立。已安装显示打开时，详情页留电脑端 EXE 入口，点开同一个弹窗下载。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.66"
+    "version": "0.1.67"
   },
-  "updatedAt": "2026-12-30T01:51:37+08:00",
+  "updatedAt": "2026-12-30T01:54:35+08:00",
   "website": "https://lnan1314.github.io/nancypress-store/",
   "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }
