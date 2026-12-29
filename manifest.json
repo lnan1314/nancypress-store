@@ -359,16 +359,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.48.apk",
-    "apkFile": "NanCypress-Store-0.1.48.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.49.apk",
+    "apkFile": "NanCypress-Store-0.1.49.apk",
     "apkSize": 218770,
-    "changelogApk": "修复分段下载续传对不上就失败停住：下载请求禁用压缩，分段对不上自动删掉当前段残数据、整段重新下载，多次失败才提示。\n下载失败提示说人话，不再显示原始异常码。\n下载页状态与大小一行显示，不再换行挤压。",
+    "changelogApk": "安装完成后自动删除安装包只留记录；下载记录右上角小叉号可删除记录。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n修复分段下载续传对不上就失败停住：下载请求禁用压缩，分段对不上自动删掉当前段残数据、整段重新下载，多次失败才提示。\n下载失败提示说人话，不再显示原始异常码。\n下载页状态与大小一行显示，不再换行挤压。",
+    "notes": "【APK】\n安装完成后自动删除安装包只留记录；下载记录右上角小叉号可删除记录。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.48"
+    "version": "0.1.49"
   },
-  "updatedAt": "2026-12-30 00:26"
+  "updatedAt": "2026-12-30T00:32:00.696192+08:00"
 }
