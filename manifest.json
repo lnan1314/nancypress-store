@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.29.apk",
-    "apkFile": "NanCypress-Store-0.1.29.apk",
-    "apkSize": 190098,
-    "changelogApk": "设置一级列表加一项「GUI」，与「通用设置」并列；玻璃磨砂度滑杆移入 GUI 二级页，只留一处；通用设置保留清单地址、恢复默认资料、关于。二级返回一级、一级返回我的。",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.31.apk",
+    "apkFile": "NanCypress-Store-0.1.31.apk",
+    "apkSize": 194194,
+    "changelogApk": "底部选择改 iOS 式：左侧悬浮玻璃胶囊放今日/App/我的三标签，右侧单独圆形搜索钮；透镜按住横拖放大折射跟随、松手吸附切页，点搜索圆钮展开搜索栏；详情/设置/弹窗时胶囊与搜索钮一起隐藏。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n设置一级列表加一项「GUI」，与「通用设置」并列；玻璃磨砂度滑杆移入 GUI 二级页，只留一处；通用设置保留清单地址、恢复默认资料、关于。二级返回一级、一级返回我的。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n底部选择改 iOS 式：左侧悬浮玻璃胶囊放今日/App/我的三标签，右侧单独圆形搜索钮；透镜按住横拖放大折射跟随、松手吸附切页，点搜索圆钮展开搜索栏；详情/设置/弹窗时胶囊与搜索钮一起隐藏。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.29"
+    "version": "0.1.31"
   },
   "updatedAt": "2026-12-29"
 }
