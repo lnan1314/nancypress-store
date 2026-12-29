@@ -111,16 +111,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.31.apk",
-    "apkFile": "NanCypress-Store-0.1.31.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.33.apk",
+    "apkFile": "NanCypress-Store-0.1.33.apk",
     "apkSize": 194194,
-    "changelogApk": "底部选择改 iOS 式：左侧悬浮玻璃胶囊放今日/App/我的三标签，右侧单独圆形搜索钮；透镜按住横拖放大折射跟随、松手吸附切页，点搜索圆钮展开搜索栏；详情/设置/弹窗时胶囊与搜索钮一起隐藏。",
+    "changelogApk": "所有底部弹窗按 iOS sheet 重做：全屏黑色遮罩压暗下层，弹窗高不透明实色玻璃底、文字高对比可读、顶部 grabber、圆角 28、滑入动画；点遮罩关闭，弹窗时 dock 与搜索钮隐藏，键盘弹出时弹窗上移不被盖。dock 折射按 liquidglass.dev 文档重接：--lg-surface 透明、去掉自加模糊、光学参数按文档范围，透镜折射可见。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n底部选择改 iOS 式：左侧悬浮玻璃胶囊放今日/App/我的三标签，右侧单独圆形搜索钮；透镜按住横拖放大折射跟随、松手吸附切页，点搜索圆钮展开搜索栏；详情/设置/弹窗时胶囊与搜索钮一起隐藏。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n所有底部弹窗按 iOS sheet 重做：全屏黑色遮罩压暗下层，弹窗高不透明实色玻璃底、文字高对比可读、顶部 grabber、圆角 28、滑入动画；点遮罩关闭，弹窗时 dock 与搜索钮隐藏，键盘弹出时弹窗上移不被盖。dock 折射按 liquidglass.dev 文档重接：--lg-surface 透明、去掉自加模糊、光学参数按文档范围，透镜折射可见。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.31"
+    "version": "0.1.33"
   },
   "updatedAt": "2026-12-29"
 }
