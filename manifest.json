@@ -468,26 +468,26 @@
  ],
  "name": "NanCypress 软件发布",
  "store": {
-  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
-  "apkFile": "NanCypress-Store-0.1.58.apk",
+  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
+  "apkFile": "NanCypress-Store-0.1.59.apk",
   "apkMirrors": [
-   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
-   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
-   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
-   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
-   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.58.apk",
-   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.58.apk"
+   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
+   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
+   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
+   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
+   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.59.apk",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.59.apk"
   ],
-  "apkSize": 206482,
-  "changelogApk": "所有下载多镜像自动切换：商店更新、APK、分段包、EXE 一个镜像失败自动换下一个重试，不用手动点。\nCrystalWheel EXE 改分 14 段走国内镜像下载、自动合并并校验，不再只走 GitHub Releases。\n清单读取多镜像，网站提供国内镜像链接。",
-  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.58",
+  "apkSize": 210578,
+  "changelogApk": "修复清单加载卡在骨架屏：多镜像并行竞速、单镜像 3 秒超时，最快成功先显示，不等慢镜像。\n本地缓存上次清单先显示再后台更新，全失败显示重试。",
+  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.59",
   "id": "store",
   "name": "NC Store",
-  "notes": "【APK】\n所有下载多镜像自动切换：商店更新、APK、分段包、EXE 一个镜像失败自动换下一个重试，不用手动点。\nCrystalWheel EXE 改分 14 段走国内镜像下载、自动合并并校验，不再只走 GitHub Releases。\n清单读取多镜像，网站提供国内镜像链接。",
+  "notes": "【APK】\n修复清单加载卡在骨架屏：多镜像并行竞速、单镜像 3 秒超时，最快成功先显示，不等慢镜像。\n本地缓存上次清单先显示再后台更新，全失败显示重试。",
   "subtitle": "手机商店，读 GitHub 清单下载和更新",
-  "version": "0.1.58"
+  "version": "0.1.59"
  },
- "updatedAt": "2026-12-30T01:11:16+08:00",
+ "updatedAt": "2026-12-30T01:14:25+08:00",
  "website": "https://lnan1314.github.io/nancypress-store/",
  "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }
