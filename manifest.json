@@ -359,16 +359,16 @@
   },
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.43.apk",
-    "apkFile": "NanCypress-Store-0.1.43.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.45.apk",
+    "apkFile": "NanCypress-Store-0.1.45.apk",
     "apkSize": 202386,
-    "changelogApk": "支持大包分段下载合并校验，MyCarting 可直接在商店下载安装。",
+    "changelogApk": "全部大按钮改普通按钮：纯蓝/浅灰、圆角14、文字居中，按压缩放果冻，无内层错位无残角。",
     "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n支持大包分段下载：MyCarting 154MB 拆 41 段存 GitHub 仓库，商店顺序下载、自动合并、SHA-256 校验后调起系统安装器。单文件下载逻辑保留。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
+    "notes": "【APK】\n全部大按钮（下载 APK、先不装等）不用液态玻璃层，改普通按钮：纯蓝/浅灰、圆角14、文字居中，按压整体缩放果冻回弹，无内层错位、无残角。\n【EXE】\n无更新（商店无 EXE；CrystalWheel EXE 仍 1.0.0）。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.43"
+    "version": "0.1.45"
   },
-  "updatedAt": "2026-12-29 16:04"
+  "updatedAt": "2026-12-30 00:10"
 }
