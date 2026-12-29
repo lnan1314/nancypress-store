@@ -468,26 +468,26 @@
   ],
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
-    "apkFile": "NanCypress-Store-0.1.67.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
+    "apkFile": "NanCypress-Store-0.1.68.apk",
     "apkMirrors": [
-      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
-      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
-      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
-      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
-      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.67.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.67.apk"
+      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
+      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
+      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
+      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
+      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.68.apk"
     ],
     "apkSize": 218770,
-    "changelogApk": "外面只留一个获取/打开按钮，删掉外面的 EXE 按钮；点获取弹窗里第一个按钮下载 APK、第二个下载 EXE，各自独立。已安装显示打开时，详情页留电脑端 EXE 入口，点开同一个弹窗下载。",
-    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.67",
+    "changelogApk": "获取弹窗改空间景深模态卡：底部弹簧升起，背景同步缩放 0.92× 并压暗 34%，下拽 1:1 联动背景恢复，松手回弹或关闭。详情、设置、下载等二级页支持左边缘右滑视差返回：当前页 1:1 跟手，底层页 0.3× 视差同步从暗变亮，松手完成返回或回弹。",
+    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.68",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n外面只留一个获取/打开按钮，删掉外面的 EXE 按钮；点获取弹窗里第一个按钮下载 APK、第二个下载 EXE，各自独立。已安装显示打开时，详情页留电脑端 EXE 入口，点开同一个弹窗下载。",
+    "notes": "【APK】\n获取弹窗改空间景深模态卡：底部弹簧升起，背景同步缩放 0.92× 并压暗 34%，下拽 1:1 联动背景恢复，松手回弹或关闭。详情、设置、下载等二级页支持左边缘右滑视差返回：当前页 1:1 跟手，底层页 0.3× 视差同步从暗变亮，松手完成返回或回弹。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.67"
+    "version": "0.1.68"
   },
-  "updatedAt": "2026-12-30T01:54:35+08:00",
+  "updatedAt": "2026-12-30T05:01:36+08:00",
   "website": "https://lnan1314.github.io/nancypress-store/",
   "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }
