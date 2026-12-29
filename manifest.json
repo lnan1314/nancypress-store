@@ -468,26 +468,26 @@
   ],
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
-    "apkFile": "NanCypress-Store-0.1.68.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.69.apk",
+    "apkFile": "NanCypress-Store-0.1.69.apk",
     "apkMirrors": [
-      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
-      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
-      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
-      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
-      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.68.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.68.apk"
+      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.69.apk",
+      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.69.apk",
+      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.69.apk",
+      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.69.apk",
+      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.69.apk",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.69.apk"
     ],
     "apkSize": 218770,
-    "changelogApk": "获取弹窗改空间景深模态卡：底部弹簧升起，背景同步缩放 0.92× 并压暗 34%，下拽 1:1 联动背景恢复，松手回弹或关闭。详情、设置、下载等二级页支持左边缘右滑视差返回：当前页 1:1 跟手，底层页 0.3× 视差同步从暗变亮，松手完成返回或回弹。",
-    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.68",
+    "changelogApk": "修复侧滑返回层级：进二级菜单侧滑逐级返回上一级（GUI/通用设置→设置→我的，详情/下载→来源页），不再直接返回桌面；底层视差页显示正确的上一级。",
+    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.69",
     "id": "store",
     "name": "NC Store",
-    "notes": "【APK】\n获取弹窗改空间景深模态卡：底部弹簧升起，背景同步缩放 0.92× 并压暗 34%，下拽 1:1 联动背景恢复，松手回弹或关闭。详情、设置、下载等二级页支持左边缘右滑视差返回：当前页 1:1 跟手，底层页 0.3× 视差同步从暗变亮，松手完成返回或回弹。",
+    "notes": "【APK】\n修复侧滑返回层级：进二级菜单侧滑逐级返回上一级（GUI/通用设置→设置→我的，详情/下载→来源页），不再直接返回桌面；底层视差页显示正确的上一级。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.68"
+    "version": "0.1.69"
   },
-  "updatedAt": "2026-12-30T05:01:36+08:00",
+  "updatedAt": "2026-12-30T05:12:54+08:00",
   "website": "https://lnan1314.github.io/nancypress-store/",
   "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }
