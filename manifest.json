@@ -468,26 +468,26 @@
  ],
  "name": "NanCypress 软件发布",
  "store": {
-  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
-  "apkFile": "NanCypress-Store-0.1.64.apk",
+  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.65.apk",
+  "apkFile": "NanCypress-Store-0.1.65.apk",
   "apkMirrors": [
-   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
-   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
-   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
-   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
-   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.64.apk",
-   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.64.apk"
+   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.65.apk",
+   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.65.apk",
+   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.65.apk",
+   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.65.apk",
+   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.65.apk",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.65.apk"
   ],
-  "apkSize": 214674,
-  "changelogApk": "修复 EXE 下载卡在旧进度：重试/继续时校验任务规格与当前清单一致，不一致清掉旧分段残留按新版重新下载；分段失败自动换镜像无限重试到成功（暂停/取消除外），不报失败卡住。清单地址自动在 GitHub 与国内镜像间竞速选最快，通用设置显示当前自动选择，手动填写改为高级可选。",
-  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.64",
+  "apkSize": 218770,
+  "changelogApk": "修复国内下载卡在 7%：分段包 Range 改按段内偏移请求（旧版误用全局偏移，第 2 段起全失败）；下载卡死检测，连接 5 秒无新数据自动断开换镜像重试；扩充国内镜像并测速选最快线路优先；旧任务残留彻底清掉重下。",
+  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.65",
   "id": "store",
   "name": "NC Store",
-  "notes": "【APK】\n修复 EXE 下载卡在旧进度：重试/继续时校验任务规格与当前清单一致，不一致清掉旧分段残留按新版重新下载；分段失败自动换镜像无限重试到成功（暂停/取消除外），不报失败卡住。清单地址自动在 GitHub 与国内镜像间竞速选最快，通用设置显示当前自动选择，手动填写改为高级可选。",
+  "notes": "【APK】\n修复国内下载卡在 7%：分段包 Range 改按段内偏移请求（旧版误用全局偏移，第 2 段起全失败）；下载卡死检测，连接 5 秒无新数据自动断开换镜像重试；扩充国内镜像并测速选最快线路优先；旧任务残留彻底清掉重下。",
   "subtitle": "手机商店，读 GitHub 清单下载和更新",
-  "version": "0.1.64"
+  "version": "0.1.65"
  },
- "updatedAt": "2026-12-30T01:33:21+08:00",
+ "updatedAt": "2026-12-30T01:47:39+08:00",
  "website": "https://lnan1314.github.io/nancypress-store/",
  "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }
