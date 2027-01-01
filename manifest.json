@@ -468,24 +468,24 @@
   ],
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.73.apk",
-    "apkFile": "NanCypress-Store-0.1.73.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
+    "apkFile": "NanCypress-Store-0.1.74.apk",
     "apkMirrors": [
-      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.73.apk",
-      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.73.apk",
-      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.73.apk",
-      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.73.apk",
-      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.73.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.73.apk"
+      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
+      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
+      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
+      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
+      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.74.apk"
     ],
-    "apkSize": 231058,
-    "changelogApk": "按苹果官方文档的样子重做液态玻璃：底部栏和搜索钮恢复正常大小、同高对齐、不重叠，后面的字只模糊不扭曲；弹窗、按钮、返回键都清楚好认，内容还是普通白卡。软件图标按苹果图标规则重绘：横排大写 NC、白字蓝底，背景铺满、字母居中，带一点分层玻璃光影。修好设置里玻璃磨砂度滑杆只能点、不能拖的问题：按住滑块横着拖，百分比和玻璃预览跟着手指连续变，松手保存。外观选「跟随系统」时真正读取手机当前是暗色还是浅色，系统里切换深浅色商店跟着变。",
-    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.73",
+    "apkSize": 235154,
+    "changelogApk": "补回顶部渐变：内容上滑到状态栏和摄像头底下时，在两倍摄像头区域里渐渐淡出，不再和返回键叠在一起，返回键保持清楚好点；没上滑时不盖标题。底部栏照苹果原生标签栏的样子补齐：左边液态玻璃胶囊里图标在上、文字在下，选中项有透镜胶囊罩住并变色，右边单独一个圆形搜索钮和胶囊同高；按住横拖透镜跟手、底下图标放大、松手吸附切页；往下滚动时栏收小，滚回顶部或点标签恢复。",
+    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.74",
     "id": "store",
     "name": "NC Store",
-    "notes": "【安装包】\n按苹果官方文档的样子重做液态玻璃：底部栏和搜索钮恢复正常大小、同高对齐、不重叠，后面的字只模糊不扭曲；弹窗、按钮、返回键都清楚好认，内容还是普通白卡。软件图标按苹果图标规则重绘：横排大写 NC、白字蓝底，背景铺满、字母居中，带一点分层玻璃光影。修好设置里玻璃磨砂度滑杆只能点、不能拖的问题：按住滑块横着拖，百分比和玻璃预览跟着手指连续变，松手保存。外观选「跟随系统」时真正读取手机当前是暗色还是浅色，系统里切换深浅色商店跟着变。",
+    "notes": "【安装包】\n补回顶部渐变：内容上滑到状态栏和摄像头底下时，在两倍摄像头区域里渐渐淡出，不再和返回键叠在一起，返回键保持清楚好点；没上滑时不盖标题。底部栏照苹果原生标签栏的样子补齐：左边液态玻璃胶囊里图标在上、文字在下，选中项有透镜胶囊罩住并变色，右边单独一个圆形搜索钮和胶囊同高；按住横拖透镜跟手、底下图标放大、松手吸附切页；往下滚动时栏收小，滚回顶部或点标签恢复。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.73"
+    "version": "0.1.74"
   },
   "updatedAt": "2027-01-01T13:36:00+08:00",
   "website": "https://lnan1314.github.io/nancypress-store/",
