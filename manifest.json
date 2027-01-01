@@ -1,5 +1,136 @@
 {
   "apps": {
+    "acm": {
+      "apkFile": "rustyAC-glass-1.0.0.apk",
+      "apkParts": [
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part1",
+          "sha256": "24829a0b45998e9b97f01263df6dfa17d0cf95aa7845a17c34444027952f4f60",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part1"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part2",
+          "sha256": "e2e85aaf702f340858a152826f2660cd8d60ce8ed8c3b743118853617b78eff3",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part2"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part3",
+          "sha256": "fc6e17897815b17c161f40b5805e424f2702ea14107342d0e887c2f6f837ce00",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part3"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part4",
+          "sha256": "f8485db8fa3961993455afabb7e73973181ad837da4a27a960bd54390eefa310",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part4"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part5",
+          "sha256": "be3e298eeeaaa9c70f2b25006ea9bfd761a02212942052556bd295229d81e2c4",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part5"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part6",
+          "sha256": "1016d22e6b823fa539ca7fe9e2b71eab330af57587670d2d0f0cdf51e087f3f6",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part6"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part7",
+          "sha256": "3b068443f78fb6e18ca4e29cf86a3fbe3067be8d4dabca9593b4aac403558f15",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part7"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part8",
+          "sha256": "7c519581352ec16402879a4df4b52bfd531cf1887dccc4f70d68d8d32f58cc53",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part8"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part9",
+          "sha256": "4191b632b0e0de9b917cdcbd069ae2a64aa65b5a2869478281c3c01009bee3e4",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part9"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part10",
+          "sha256": "6e96253b58ebddb7ea63115e0759c547f3ddfa39ec50bda1cf501c91d25a7ca9",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part10"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part11",
+          "sha256": "0b732059f985759206305cc1ebc6b687a910bf8c95238a490efe5aecdefea048",
+          "size": 4000000,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part11"
+        },
+        {
+          "file": "rustyAC-glass-1.0.0.apk.part12",
+          "sha256": "1b3945da7098ccbf3ba889d75f1761f01cd7589501eb91f3afc2d33bead02b85",
+          "size": 968369,
+          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part12"
+        }
+      ],
+      "apkSha256": "baea63d37478a0c88c82812c405ff08d33a4d0c538160e03a03bc7a3417404f6",
+      "apkSize": 44968369,
+      "category": "游戏",
+      "changelogApk": "ACM 正式版 1.0.0 上架 NC Store。\n液态玻璃外壳：下载、文件、设置三页真折射，控件重叠不融合、不重影，登录圆钮液滴弹出。\n游戏资源分部分下载，可暂停续传，后台下载带通知和流体云，下载速度每秒刷新。\n驾驶触屏整套液态玻璃贴图，方向盘线性跟手左右各 90°，油门刹车双踏板。\n需要 Steam 版神力科莎账号登录下载游戏资源。原版不要卸载，已下载的资源会丢；本版与原版共存安装。\n原作者 jinyueqingfeng，原项目 rustyAC（github.com/jinyueqingfeng/ACM），二改 NanCypress。交流群 176522265。",
+      "developer": "NanCypress（二改）",
+      "developerShort": "NanCypress",
+      "featured": false,
+      "getNote": "安装包约 43MB，分 12 段从 GitHub 镜像下载、自动合并并校验完整性，完后调起系统安装器。与原版共存，原版不要卸载，已下载的资源会丢。",
+      "gradient": "linear-gradient(150deg,#1a0505,#7f1d1d 55%,#dc2626)",
+      "highlights": [
+        "液态玻璃外壳：真折射，控件重叠不融合、不重影",
+        "Steam 登录下载游戏资源",
+        "分部分下载可暂停续传，后台通知加流体云",
+        "驾驶触屏液态玻璃贴图，方向盘线性跟手 ±90°",
+        "与原版共存安装，原版不要卸载"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/acm.png?v=1.0.0",
+      "id": "acm",
+      "intro": "ACM 是神力科莎（Assetto Corsa）安卓版 rustyAC 的液态玻璃二改：外壳换成液态玻璃，驾驶触屏整套重绘。需要 Steam 版神力科莎账号登录下载游戏资源，资源下到手机 Download/assettocorsa 目录。与原版共存安装，原版千万不要卸载，已下载的资源会丢。原作者 jinyueqingfeng，原项目 rustyAC，二改 NanCypress。交流群 176522265。",
+      "keywords": "神力科莎 assetto corsa acm rustyac 赛车 驾驶",
+      "kicker": "新上架",
+      "name": "ACM",
+      "notes": "【APK】\nACM 正式版 1.0.0 上架 NC Store。\n液态玻璃外壳：下载、文件、设置三页真折射，控件重叠不融合、不重影，登录圆钮液滴弹出。\n游戏资源分部分下载，可暂停续传，后台下载带通知和流体云，下载速度每秒刷新。\n驾驶触屏整套液态玻璃贴图，方向盘线性跟手左右各 90°，油门刹车双踏板。\n需要 Steam 版神力科莎账号登录下载游戏资源。原版不要卸载，已下载的资源会丢；本版与原版共存安装。\n原作者 jinyueqingfeng，原项目 rustyAC（github.com/jinyueqingfeng/ACM），二改 NanCypress。交流群 176522265。",
+      "openSource": "原作者：jinyueqingfeng。原项目：https://github.com/jinyueqingfeng/ACM（rustyAC）。二改：NanCypress。交流群 176522265。",
+      "order": 3,
+      "packageName": "com.rustyac.glassui",
+      "screenshots": [
+        {
+          "cap": "驾驶舱视角",
+          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-1.jpg",
+          "sub": "液态玻璃触屏 · 方向盘与双踏板"
+        },
+        {
+          "cap": "赛车座舱",
+          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-2.jpg",
+          "sub": "转速表 · 升降挡 · 油门刹车"
+        },
+        {
+          "cap": "赛道驾驶",
+          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-3.jpg",
+          "sub": "方向盘线性跟手 · 左右各 90°"
+        },
+        {
+          "cap": "车尾视角",
+          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-4.jpg",
+          "sub": "触屏控件整套液态玻璃"
+        }
+      ],
+      "short": "ACM",
+      "sourceUrl": "https://github.com/jinyueqingfeng/ACM",
+      "status": "正式版",
+      "subtitle": "神力科莎安卓版 · 液态玻璃",
+      "tagline": "神力科莎装进口袋，液态玻璃外壳，方向盘线性跟手。",
+      "version": "1.0.0"
+    },
     "crystalwheel": {
       "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
       "apkFile": "CrystalWheel-glass-1.0.1.apk",
@@ -487,7 +618,7 @@
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
     "version": "0.1.78"
   },
-  "updatedAt": "2027-01-01T20:52:00+08:00",
+  "updatedAt": "2027-01-02T03:20:00+08:00",
   "website": "https://lnan1314.github.io/nancypress-store/",
   "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }
