@@ -468,24 +468,24 @@
   ],
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.77.apk",
-    "apkFile": "NanCypress-Store-0.1.77.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+    "apkFile": "NanCypress-Store-0.1.78.apk",
     "apkMirrors": [
-      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.77.apk",
-      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.77.apk",
-      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.77.apk",
-      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.77.apk",
-      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.77.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.77.apk"
+      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.78.apk"
     ],
-    "apkSize": 235154,
-    "changelogApk": "样子回退到之前的版本：底部栏白色透镜胶囊加搜索圆钮、返回键、获取键、弹窗、设置、滑杆都回到原来的样子和圆角，照组件库抄的那套撤掉。保留修好的功能：磨砂滑杆横拖、跟随系统深浅色、顶部两倍摄像头渐变、底部栏图标加文字和滚动收小。返回键能点、底部栏点按和拖动都能切页、滚动流畅度回到以前的水平。下载、流体云、侧滑逐级返回、弹窗下拽都不变。",
-    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.77",
+    "apkSize": 427898,
+    "changelogApk": "UI 和交互同步 ACM 已验证做法：功能层全真折射，控件重叠不融合、不重影，滚动时折射逐帧同步。底部栏、搜索钮、返回键、获取键、弹窗按钮、搜索栏、磨砂滑杆、外观三选全用开源组件原样。纯白浅灰背景、内容区普通白卡。顶部渐变、滑杆拖动、跟随系统、下载、侧滑逐级返回保留。",
+    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.78",
     "id": "store",
     "name": "NC Store",
-    "notes": "【安装包】\n样子回退到之前的版本：底部栏白色透镜胶囊加搜索圆钮、返回键、获取键、弹窗、设置、滑杆都回到原来的样子和圆角，照组件库抄的那套撤掉。保留修好的功能：磨砂滑杆横拖、跟随系统深浅色、顶部两倍摄像头渐变、底部栏图标加文字和滚动收小。返回键能点、底部栏点按和拖动都能切页、滚动流畅度回到以前的水平。下载、流体云、侧滑逐级返回、弹窗下拽都不变。",
+    "notes": "【安装包】\nUI 和交互同步 ACM 已验证做法：功能层全真折射，控件重叠不融合、不重影，滚动时折射逐帧同步。底部栏、搜索钮、返回键、获取键、弹窗按钮、搜索栏、磨砂滑杆、外观三选全用开源组件原样。纯白浅灰背景、内容区普通白卡。顶部渐变、滑杆拖动、跟随系统、下载、侧滑逐级返回保留。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.77"
+    "version": "0.1.78"
   },
   "updatedAt": "2027-01-01T20:52:00+08:00",
   "website": "https://lnan1314.github.io/nancypress-store/",
