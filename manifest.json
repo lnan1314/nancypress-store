@@ -104,24 +104,29 @@
       "packageName": "com.rustyac.glassui",
       "screenshots": [
         {
-          "cap": "驾驶舱视角",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-1.jpg",
-          "sub": "液态玻璃触屏 · 方向盘与双踏板"
-        },
-        {
-          "cap": "赛车座舱",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-2.jpg",
-          "sub": "转速表 · 升降挡 · 油门刹车"
-        },
-        {
-          "cap": "赛道驾驶",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-3.jpg",
-          "sub": "方向盘线性跟手 · 左右各 90°"
-        },
-        {
           "cap": "车尾视角",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-4.jpg",
-          "sub": "触屏控件整套液态玻璃"
+          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-1.jpg?v=2",
+          "sub": "奥迪 TT 杯赛车 · 液态玻璃触屏"
+        },
+        {
+          "cap": "驾驶舱视角",
+          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-2.jpg?v=2",
+          "sub": "赛车座舱 · 方向盘与双踏板"
+        },
+        {
+          "cap": "驾驶舱视角",
+          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-3.jpg?v=2",
+          "sub": "宝马座舱 · 转速表与升降挡"
+        },
+        {
+          "cap": "驾驶舱视角",
+          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-4.jpg?v=2",
+          "sub": "保时捷敞篷 · 方向盘线性跟手"
+        },
+        {
+          "cap": "驾驶舱视角",
+          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-5.jpg?v=2",
+          "sub": "法拉利座舱 · 油门刹车双踏板"
         }
       ],
       "short": "ACM",
