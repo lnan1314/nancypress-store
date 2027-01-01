@@ -468,24 +468,24 @@
   ],
   "name": "NanCypress 软件发布",
   "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
-    "apkFile": "NanCypress-Store-0.1.74.apk",
+    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.75.apk",
+    "apkFile": "NanCypress-Store-0.1.75.apk",
     "apkMirrors": [
-      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
-      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
-      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
-      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
-      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.74.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.74.apk"
+      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.75.apk",
+      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.75.apk",
+      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.75.apk",
+      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.75.apk",
+      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.75.apk",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.75.apk"
     ],
-    "apkSize": 235154,
-    "changelogApk": "补回顶部渐变：内容上滑到状态栏和摄像头底下时，在两倍摄像头区域里渐渐淡出，不再和返回键叠在一起，返回键保持清楚好点；没上滑时不盖标题。底部栏照苹果原生标签栏的样子补齐：左边液态玻璃胶囊里图标在上、文字在下，选中项有透镜胶囊罩住并变色，右边单独一个圆形搜索钮和胶囊同高；按住横拖透镜跟手、底下图标放大、松手吸附切页；往下滚动时栏收小，滚回顶部或点标签恢复。",
-    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.74",
+    "apkSize": 423802,
+    "changelogApk": "功能层换成开源液态玻璃组件原样照抄（bilalgursen/liquid-glass，MIT 开源）：底部栏、搜索钮、返回键、获取键、弹窗按钮、搜索栏、磨砂滑杆、外观三选都是库里组件的原样和尺寸，真折射；圆角按库里规格成套对齐，卡片、截图、输入框、弹窗圆角配套，内容区仍是普通白卡。顶部渐变、滑杆拖动、跟随系统深浅色、弹窗下拽、侧滑逐级返回都保留。",
+    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.75",
     "id": "store",
     "name": "NC Store",
-    "notes": "【安装包】\n补回顶部渐变：内容上滑到状态栏和摄像头底下时，在两倍摄像头区域里渐渐淡出，不再和返回键叠在一起，返回键保持清楚好点；没上滑时不盖标题。底部栏照苹果原生标签栏的样子补齐：左边液态玻璃胶囊里图标在上、文字在下，选中项有透镜胶囊罩住并变色，右边单独一个圆形搜索钮和胶囊同高；按住横拖透镜跟手、底下图标放大、松手吸附切页；往下滚动时栏收小，滚回顶部或点标签恢复。",
+    "notes": "【安装包】\n功能层换成开源液态玻璃组件原样照抄（bilalgursen/liquid-glass，MIT 开源）：底部栏、搜索钮、返回键、获取键、弹窗按钮、搜索栏、磨砂滑杆、外观三选都是库里组件的原样和尺寸，真折射；圆角按库里规格成套对齐，卡片、截图、输入框、弹窗圆角配套，内容区仍是普通白卡。顶部渐变、滑杆拖动、跟随系统深浅色、弹窗下拽、侧滑逐级返回都保留。",
     "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.74"
+    "version": "0.1.75"
   },
   "updatedAt": "2027-01-01T13:36:00+08:00",
   "website": "https://lnan1314.github.io/nancypress-store/",
