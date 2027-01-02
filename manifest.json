@@ -1,629 +1,629 @@
 {
-  "apps": {
-    "acm": {
-      "apkFile": "rustyAC-glass-1.0.0.apk",
-      "apkParts": [
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part1",
-          "sha256": "24829a0b45998e9b97f01263df6dfa17d0cf95aa7845a17c34444027952f4f60",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part1"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part2",
-          "sha256": "e2e85aaf702f340858a152826f2660cd8d60ce8ed8c3b743118853617b78eff3",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part2"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part3",
-          "sha256": "fc6e17897815b17c161f40b5805e424f2702ea14107342d0e887c2f6f837ce00",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part3"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part4",
-          "sha256": "f8485db8fa3961993455afabb7e73973181ad837da4a27a960bd54390eefa310",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part4"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part5",
-          "sha256": "be3e298eeeaaa9c70f2b25006ea9bfd761a02212942052556bd295229d81e2c4",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part5"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part6",
-          "sha256": "1016d22e6b823fa539ca7fe9e2b71eab330af57587670d2d0f0cdf51e087f3f6",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part6"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part7",
-          "sha256": "3b068443f78fb6e18ca4e29cf86a3fbe3067be8d4dabca9593b4aac403558f15",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part7"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part8",
-          "sha256": "7c519581352ec16402879a4df4b52bfd531cf1887dccc4f70d68d8d32f58cc53",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part8"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part9",
-          "sha256": "4191b632b0e0de9b917cdcbd069ae2a64aa65b5a2869478281c3c01009bee3e4",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part9"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part10",
-          "sha256": "6e96253b58ebddb7ea63115e0759c547f3ddfa39ec50bda1cf501c91d25a7ca9",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part10"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part11",
-          "sha256": "0b732059f985759206305cc1ebc6b687a910bf8c95238a490efe5aecdefea048",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part11"
-        },
-        {
-          "file": "rustyAC-glass-1.0.0.apk.part12",
-          "sha256": "1b3945da7098ccbf3ba889d75f1761f01cd7589501eb91f3afc2d33bead02b85",
-          "size": 968369,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.0.0.apk.part12"
-        }
-      ],
-      "apkSha256": "baea63d37478a0c88c82812c405ff08d33a4d0c538160e03a03bc7a3417404f6",
-      "apkSize": 44968369,
-      "category": "游戏",
-      "changelogApk": "ACM 正式版 1.0.0 上架 NC Store。\n液态玻璃外壳：下载、文件、设置三页真折射，控件重叠不融合、不重影，登录圆钮液滴弹出。\n游戏资源分部分下载，可暂停续传，后台下载带通知和流体云，下载速度每秒刷新。\n驾驶触屏整套液态玻璃贴图，方向盘线性跟手左右各 90°，油门刹车双踏板。\n需要 Steam 版神力科莎账号登录下载游戏资源。原版不要卸载，已下载的资源会丢；本版与原版共存安装。\n原作者 jinyueqingfeng，原项目 rustyAC（github.com/jinyueqingfeng/ACM），二改 NanCypress。交流群 176522265。",
-      "developer": "NanCypress（二改）",
-      "developerShort": "NanCypress",
-      "featured": false,
-      "getNote": "安装包约 43MB，分 12 段从 GitHub 镜像下载、自动合并并校验完整性，完后调起系统安装器。与原版共存，原版不要卸载，已下载的资源会丢。",
-      "gradient": "linear-gradient(150deg,#1a0505,#7f1d1d 55%,#dc2626)",
-      "highlights": [
-        "液态玻璃外壳：真折射，控件重叠不融合、不重影",
-        "Steam 登录下载游戏资源",
-        "分部分下载可暂停续传，后台通知加流体云",
-        "驾驶触屏液态玻璃贴图，方向盘线性跟手 ±90°",
-        "与原版共存安装，原版不要卸载"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/acm.png?v=1.0.0",
-      "id": "acm",
-      "intro": "ACM 是神力科莎（Assetto Corsa）安卓版 rustyAC 的液态玻璃二改：外壳换成液态玻璃，驾驶触屏整套重绘。需要 Steam 版神力科莎账号登录下载游戏资源，资源下到手机 Download/assettocorsa 目录。与原版共存安装，原版千万不要卸载，已下载的资源会丢。原作者 jinyueqingfeng，原项目 rustyAC，二改 NanCypress。交流群 176522265。",
-      "keywords": "神力科莎 assetto corsa acm rustyac 赛车 驾驶",
-      "kicker": "新上架",
-      "name": "ACM",
-      "notes": "【APK】\nACM 正式版 1.0.0 上架 NC Store。\n液态玻璃外壳：下载、文件、设置三页真折射，控件重叠不融合、不重影，登录圆钮液滴弹出。\n游戏资源分部分下载，可暂停续传，后台下载带通知和流体云，下载速度每秒刷新。\n驾驶触屏整套液态玻璃贴图，方向盘线性跟手左右各 90°，油门刹车双踏板。\n需要 Steam 版神力科莎账号登录下载游戏资源。原版不要卸载，已下载的资源会丢；本版与原版共存安装。\n原作者 jinyueqingfeng，原项目 rustyAC（github.com/jinyueqingfeng/ACM），二改 NanCypress。交流群 176522265。",
-      "openSource": "原作者：jinyueqingfeng。原项目：https://github.com/jinyueqingfeng/ACM（rustyAC）。二改：NanCypress。交流群 176522265。",
-      "order": 3,
-      "packageName": "com.rustyac.glassui",
-      "screenshots": [
-        {
-          "cap": "车尾视角",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-1.jpg?v=2",
-          "sub": "奥迪 TT 杯赛车 · 液态玻璃触屏"
-        },
-        {
-          "cap": "驾驶舱视角",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-2.jpg?v=2",
-          "sub": "赛车座舱 · 方向盘与双踏板"
-        },
-        {
-          "cap": "驾驶舱视角",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-3.jpg?v=2",
-          "sub": "宝马座舱 · 转速表与升降挡"
-        },
-        {
-          "cap": "驾驶舱视角",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-4.jpg?v=2",
-          "sub": "保时捷敞篷 · 方向盘线性跟手"
-        },
-        {
-          "cap": "驾驶舱视角",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-5.jpg?v=2",
-          "sub": "法拉利座舱 · 油门刹车双踏板"
-        }
-      ],
-      "short": "ACM",
-      "sourceUrl": "https://github.com/jinyueqingfeng/ACM",
-      "status": "正式版",
-      "subtitle": "神力科莎安卓版 · 液态玻璃",
-      "tagline": "神力科莎装进口袋，液态玻璃外壳，方向盘线性跟手。",
-      "version": "1.0.0"
+ "apps": {
+  "acm": {
+   "apkFile": "rustyAC-glass-1.20.58.apk",
+   "apkParts": [
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part1",
+     "sha256": "e4a403394371e9592ec0e2cd33e6663f76ff0cf831ee0df2f9afdce6d2b3c6ca",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part1"
     },
-    "crystalwheel": {
-      "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
-      "apkFile": "CrystalWheel-glass-1.0.1.apk",
-      "apkMirrors": [
-        "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
-        "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
-        "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
-        "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
-        "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/CrystalWheel-glass-1.0.1.apk"
-      ],
-      "apkSize": 1086967,
-      "category": "游戏工具",
-      "changelogApk": "修复所有按键失效（只有方向盘和油门刹车能用）：按键映射改为等电脑确认、未确认自动重发，按键按下时也会补发；老配置缺失的默认六键自动补齐。\n方向盘延迟优化：触摸转向立即发送不走节流，取触摸合并事件最新位置；空闲不再每帧发包堵住转向包；陀螺仪转向平滑加快、滞后减小。",
-      "changelogExe": "修复所有按键失效：服务端内置全部按键默认映射，映射下发丢失也能用；自动给欧卡2档案每个动作补键盘绑定（只有手柄绑定的档案也能认键盘注入），退出自动还原；键盘注入带虚拟键码，被系统拒绝时日志提示。\n同步新版驾驶界面与方向盘延迟优化，正式连接手机与电脑必须同为 1.0.1 一起换。",
-      "developer": "NanCypress（二改界面）",
-      "developerShort": "NanCypress",
-      "exe": "https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe",
-      "exeFile": "CrystalWheel-glass-1.0.1.exe",
-      "exeMirrors": [
-        "https://gh-proxy.com/https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe",
-        "https://ghproxy.net/https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe",
-        "https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe"
-      ],
-      "exeParts": [
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part1",
-          "sha256": "0c42620a99cfc1ef986caba1c7d22d9de1cae3c3f1dd7d4da7fead1a47fddc0e",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part1"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part2",
-          "sha256": "90b74ea307fd066b02db19ab1a4e0645d3aa4be236b5ef6e4631b90d917f1f88",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part2"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part3",
-          "sha256": "5d1eff3695bdeb06172efd4e090662971a964f8df981a08d1dcb281439a22101",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part3"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part4",
-          "sha256": "3e66660e2a3db5dc1695c597cf1c86367f51e98717344defff245b7394b466e3",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part4"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part5",
-          "sha256": "aa4c764acdd20e21ad9c7b7661d7f23499cb0a4a983128974120c71042f39ca8",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part5"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part6",
-          "sha256": "451ee9eece6cffc5f6d61b515fc7759adc8f87727934dec76d56c85e2778de3d",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part6"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part7",
-          "sha256": "dd09a462a9c1f124753d96fb4196d2746c978340975e18207be2f30f66e495b3",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part7"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part8",
-          "sha256": "72dc7234c3ca2a1faa5cd449192c247e94adf8e61500b02091212b9582e992d9",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part8"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part9",
-          "sha256": "e66ba89d2ac34c6f7b54675bbe18c18ea89262bacd02a5737fab5f5d3189b2b2",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part9"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part10",
-          "sha256": "43b34768c26400c6d01772a41c72e1e66ce911f8a86f2b0ce7db9468fe8af795",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part10"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part11",
-          "sha256": "f3896358c6627ce527027ea5b5dbfd9225cbf9a4dde4dc70b5eb2d7f101c2e5d",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part11"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part12",
-          "sha256": "0b1584b7a2f76cd2b1ff07b0b943b98d5fc95672eaf5ace900b206bdb1731b93",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part12"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part13",
-          "sha256": "699b73eef0c60ab58d41c8b20b4d62d5e294dcb7712d13dc89bfa93118b32731",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part13"
-        },
-        {
-          "file": "CrystalWheel-glass-1.0.1.exe.part14",
-          "sha256": "8de9df0baf8483b56dfe557384cb12dbb0736d8991f9002f84629b2ee7a9f1d5",
-          "size": 3964342,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part14"
-        }
-      ],
-      "exeSha256": "970df44346f2409fe7d36c49304d760d977a1a1d94924340bb08641ec0a74b2d",
-      "exeSize": 55964342,
-      "featured": true,
-      "getNote": "点获取后，弹窗里第一个按钮下载 APK、第二个下载 EXE，分开下载、互不影响。",
-      "gradient": "linear-gradient(150deg,#123a6d,#1c6dd9 55%,#39b6e8)",
-      "highlights": [
-        "液态玻璃界面：悬浮玻璃控件、连续曲率圆角、果冻回弹动效",
-        "自动挡 PRND 与序列档可切换：前推降档、后拉升档、点空挡回 N",
-        "陀螺仪转向与触摸方向盘两种开法",
-        "160 表底码表、完整灯光控件、可替换的左下六键",
-        "演示模式不用连接电脑也能先摸界面",
-        "配置存在手机本地，重连不用重新设置"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/crystalwheel.png?v=0.1.43",
-      "id": "crystalwheel",
-      "intro": "CrystalWheel 把安卓手机变成电脑游戏的方向盘：手机横屏当方向盘和踏板，电脑端运行接收程序，两个设备在同一局域网配对后就能开。这一版在原项目基础上只重做界面，换成液态玻璃风格，核心连接与控制功能为原作者成果。",
-      "keywords": "方向盘 驾驶 游戏 陀螺仪 模拟 crystal wheel",
-      "kicker": "精选推荐",
-      "name": "CrystalWheel 液态玻璃版",
-      "notes": "【APK】\n修复所有按键失效（只有方向盘和油门刹车能用）：按键映射改为等电脑确认、未确认自动重发，按键按下时也会补发；老配置缺失的默认六键自动补齐。\n方向盘延迟优化：触摸转向立即发送不走节流，取触摸合并事件最新位置；空闲不再每帧发包堵住转向包；陀螺仪转向平滑加快、滞后减小。\n【EXE】\n修复所有按键失效：服务端内置全部按键默认映射，映射下发丢失也能用；自动给欧卡2档案每个动作补键盘绑定（只有手柄绑定的档案也能认键盘注入），退出自动还原；键盘注入带虚拟键码，被系统拒绝时日志提示。\n同步新版驾驶界面与方向盘延迟优化，正式连接手机与电脑必须同为 1.0.1 一起换。",
-      "openSource": "原作者：AAA斯堪尼亚重卡朱师傅。原项目：https://github.com/Zrx66688/CrystalWheel（MIT 开源）。本版只改 UI，核心功能归原作者所有。",
-      "order": 1,
-      "packageName": "com.pocketwheel.app",
-      "screenshots": [
-        {
-          "cap": "横屏就是方向盘",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/demo.jpg",
-          "sub": "演示模式 · 仪表、挡位与灯光一目了然"
-        },
-        {
-          "cap": "陀螺仪转向",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/gyro.jpg",
-          "sub": "把手机当方向盘转，踏板在两侧"
-        },
-        {
-          "cap": "手感设置",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/settings.jpg",
-          "sub": "转向、踏板、配色，调整即时生效"
-        },
-        {
-          "cap": "可替换按键",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/keypicker.jpg",
-          "sub": "左下六键自己定"
-        },
-        {
-          "cap": "配对连接",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/pairing.jpg",
-          "sub": "Wi-Fi 局域网或 USB，演示模式免连接"
-        }
-      ],
-      "short": "CrystalWheel",
-      "sourceUrl": "https://github.com/Zrx66688/CrystalWheel",
-      "status": "正式版",
-      "subtitle": "手机变电脑游戏方向盘",
-      "tagline": "把手机横过来，就是一台方向盘。液态玻璃界面，自动挡和序列档都能开。",
-      "version": "1.0.1"
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part2",
+     "sha256": "f7a5826600585e0bda5820d93743261aa3193fe1d2719ea7088550f23c638c65",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part2"
     },
-    "mycarting": {
-      "apkFile": "MyCarting-glass-1.17.22.apk",
-      "apkParts": [
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part1",
-          "sha256": "d4951f7372ec9af7f3503b8916c7b2595d258ef81cc5bab232d4c74076b4f4e8",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part1"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part2",
-          "sha256": "ea8f085cfb25d749d9d6f2753e442320b4024adf046538ccb739d582cd3efa3f",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part2"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part3",
-          "sha256": "5853b19b7d891f60c4b951689ae765e16630f34b91559e03088752715190d272",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part3"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part4",
-          "sha256": "8a222705c4a1ae45309d442d51966df28e35c4f70de4474b41a4b698a5cce889",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part4"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part5",
-          "sha256": "8929671594f1af13c80585eab9552193449f0c31f4c27d001112d84859a74e08",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part5"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part6",
-          "sha256": "6cc695eb37c229c09ff1d40ae56f46db74736c291e4696eb3f5ec09d48e13698",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part6"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part7",
-          "sha256": "4749f8379111b0bba775cd1c1b54f43e06f8f731280c8a88edd3c036b83c93b3",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part7"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part8",
-          "sha256": "57bdcf428f489f2b14b083ef7fd1a07e4ef8edf65f9d6d6854bbd9a2c55983a3",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part8"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part9",
-          "sha256": "7d8809793b61f9a4ebfd03b70c1d54f95de59c474b84f14d531f6bb3cc2bb1a2",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part9"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part10",
-          "sha256": "aa27461d8027b7a0860133ebe2cf153e6446b64cd413b9405300c2f8cb17e439",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part10"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part11",
-          "sha256": "46aff943ac7f4d673763aa2a2e18735b7a6ae38eaed8672502c22e76b40b8dd0",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part11"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part12",
-          "sha256": "bb01da52c9ffb72cf114e940f5776eccf258b2fd995f3a6f2cd8babb4dd2e9d8",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part12"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part13",
-          "sha256": "a322e316c6747a4550dee8a01c6ae2993213b90fc47ad4de0ed68ab4418a1baf",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part13"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part14",
-          "sha256": "88528580d68c8b09726e1c75cadb4cfe01b12bc82756d2d095eb02affd928922",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part14"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part15",
-          "sha256": "6756fbf806c3c10214289c8e9b8e6bbfc8ed3d0abbd018863ace16ea01c65f82",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part15"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part16",
-          "sha256": "004533952a8cdbb515805259afb014268c4eac58e452a04a99b1fe9cd7f04b60",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part16"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part17",
-          "sha256": "ddfc6f7014e1678c6986b0bcfdb43b7e86396962cd4a4fca47866d86823a26d9",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part17"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part18",
-          "sha256": "d354b815e288f983a71fbd4041d687061ba40dcc07e650a570ba9b23f7ee4b24",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part18"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part19",
-          "sha256": "73804f3b115c3c16d5a2e27f4a95bbb50b096c44064ea3ab3f80c15b85553dcf",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part19"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part20",
-          "sha256": "3049aca5325775ebcf39c41037bce1ba1ccea118baf45eca904db0708d60bca1",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part20"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part21",
-          "sha256": "89b53982691e3a6973c55cfc3f5e43de04750443901dd41a9bbe4f59db71085e",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part21"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part22",
-          "sha256": "f8a4de08137458f7126f8570e04378940065cc48d0f759dc2368b431f63e56c8",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part22"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part23",
-          "sha256": "ae5c9363ad7f59bb53d856a1a596c8627bda639083c30258409fa31e753e2666",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part23"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part24",
-          "sha256": "17a928f9273f2fbdb8dd2da3a477cf7cd6082ff2c946df674bdde2b31637e2d1",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part24"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part25",
-          "sha256": "778942262bfaf2c249724d9697b7ab0348a51f70c60743478e28f85ee9c46961",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part25"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part26",
-          "sha256": "30df3fa103df4a24017f038e55989e6468b9050d54899fb118babd110632886f",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part26"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part27",
-          "sha256": "c63e6d37153b66304d15c3cfe9166067908d7c12af96e935ecfe408e91e1aa8f",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part27"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part28",
-          "sha256": "458958d68993abf0ae62e62bfcb017b1bcbfc85b07a9bafcb3cb5ca3b5bc58dd",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part28"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part29",
-          "sha256": "7a0accfb2f11ef2fc66ac1fdc7c4a30a45cf8f08cb2889ca3a08de5ac94c2139",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part29"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part30",
-          "sha256": "fc5c6158c54d438debd33adf7a92f63efaa6d179f435b9ea5ccd4c96ef38869f",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part30"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part31",
-          "sha256": "163bf8a62bad4ae368402a3ad1877797b32c29fe0578bc64396162caf82b3e8c",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part31"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part32",
-          "sha256": "f7b0760d8d92e6c5bb2bfd008a835cb39ba524cc42bc05cfc474a9e62da356c0",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part32"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part33",
-          "sha256": "4c439e90473d1f9a12685b00da57f0547dfbb209d1343443e5af530f0872816e",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part33"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part34",
-          "sha256": "dadc1fe6b8bcbf516fcd7fc85620f954ea622d4272d400342e65aeff7865718f",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part34"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part35",
-          "sha256": "e5d2ab22890515e0a9223a97854e53cd16bc19ec0d35cf7ace0d67092d9073e5",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part35"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part36",
-          "sha256": "2d1582d8c39753fe409285df7a2544acc7f58018410497a8d8c2d9acb5ef8994",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part36"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part37",
-          "sha256": "95127c2e19a983ff50c861d1df1417a0fcd913a24f74740dc6a078d054a720e9",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part37"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part38",
-          "sha256": "839b225a5f0f5f08d864077f5234791570f303523712b25f60e299001f634d34",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part38"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part39",
-          "sha256": "894e7de5cb7576d236626d919f52e182b5d9250e44acd4e143714e8e3bfae039",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part39"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part40",
-          "sha256": "2f9c21871f93350efe56ee7bc66b81b777b5365ab5b6a437d8c09954c9b77ca8",
-          "size": 4000000,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part40"
-        },
-        {
-          "file": "MyCarting-glass-1.17.22.apk.part41",
-          "sha256": "cb1d9e1d526bc5eba3f6a92b64c0f8cc7b2d1442edbcda46a27d37a604aa2f76",
-          "size": 1007657,
-          "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part41"
-        }
-      ],
-      "apkSha256": "266d34c08e5cd9641e4b01c0d96c34944105a493007d9e7617b013aa9b92a1d1",
-      "apkSize": 161007657,
-      "category": "游戏",
-      "changelogApk": "全界面换液态玻璃：主菜单、赛道/车手/房间/驾驶设置等弹窗、加载页、驾驶 HUD 按钮，半透明玻璃、背景模糊、边缘高光、苹果连续曲率圆角成套、果冻回弹动效、弹窗渐显。\n取消摄像头挖孔避让：画面铺满整个屏幕、延伸进挖孔区域，左侧黑色避让带去掉。\n油门和刹车分开：两个独立踏板都在右手边并排，刹车在左、油门在右，同高同尺寸，手指位置越靠上踩得越深，带深度填充显示。\n转向换成三辐方向盘：左下方向盘横向滑动转向，左滑左转、右滑右转，松手自动回正。\n修复 UI 显示不全：画面保持全屏，UI 整体内收，左右各留约一个摄像头宽度，菜单、弹窗、计时/速度面板、方向盘和踏板都不再被边缘裁切。\n方向盘改线性：横向滑动多少、方向盘和转向就跟多少，左右对称，不跳变、不加速，松手回正。\n方向盘离左边缘留一个摄像头距离，右侧踏板距右边缘同样距离，左右对称。\n设置里的布局编辑器同步新控件：编辑器里显示三辐方向盘和右下刹车油门双踏板，拖动/调大小后驾驶界面跟着变，保存、恢复默认、取消都正常。\n方向盘左右限位各 90°（总行程 180°）：左打满 -90°、右打满 +90°，到限位停住不能一直转圈，往回划立即跟随，线性跟手、左右对称、松手回正。\n方向盘与游戏里卡丁车方向盘转角同步：UI 转 22.5°/45°/67.5°/90° 分别对应游戏 25%/50%/75%/打满，不再稍微转一点游戏就打满。\n修复布局编辑器里方向盘被旧数据拉成椭圆：编辑器和驾驶界面方向盘都是正圆，长度/宽度滑杆联动等比，旧的长宽数据升级后自动纠正为正方形，踏板保持竖长方向。\n修复刹车油门死区：手指从踏板底部到顶部全行程线性对应 0% 到 100%，刚按下就有小开度，滑到顶才满，不再滑到大半就提前满、顶部一段没反应，踏板百分比与实际开度一致。\n布局编辑器打开第一帧方向盘就是正圆、长度宽度读数相等，不再先显示细长椭圆、拖一下才变正圆。\n布局编辑器保存生效：拖动/调大小后保存，驾驶界面立即按保存的位置大小显示，重启游戏仍保留；取消恢复进入前布局，恢复默认回到摄像头内收的默认位置。\n转向改横向滑动：手指在方向盘上左滑左转、右滑右转，方向盘图跟着转，滑 105px 打满 90°，四分之一行程 22.5°、半行程 45°，左右限位各 90°、松手回正。\n修复滑一点点游戏里就打满：真实手指位置不再直达游戏转向处理，只按原滑条等效位置喂线性转向值，滑多少转多少。\n方向盘图跟随游戏转向：手动滑动时按手指转角转，辅助跟线自动转向时也跟着游戏方向盘转。\n游戏逻辑、赛道、车辆、联机与原有入口不变。\n安装：与原版签名不同，需先卸载原版再安装本版；卸载可能清除原版存档与设置。后续液态玻璃版可直接覆盖本版升级。",
-      "developer": "NanCypress（二改界面）",
-      "developerShort": "NanCypress",
-      "featured": false,
-      "getNote": "安装包约 154MB，分 41 段从 GitHub 镜像下载、自动合并并校验完整性，完后调起系统安装器。与原版签名不同，需先卸载原版再安装本版。",
-      "gradient": "linear-gradient(150deg,#0c1418,#14532d 55%,#65a30d)",
-      "highlights": [
-        "全界面液态玻璃：半透明玻璃、背景模糊、边缘高光、苹果连续曲率圆角",
-        "三辐方向盘横滑转向，左右各 90° 限位，松手自动回正",
-        "油门刹车双踏板并排，手指越靠上踩得越深",
-        "画面铺满全屏延伸进挖孔区，UI 内收不被裁切",
-        "布局编辑器同步新控件，拖动调大小保存生效"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/mycarting.png?v=0.1.43",
-      "id": "mycarting",
-      "intro": "MyCarting 卡丁车模拟器的液态玻璃 UI 改版：只改 UI，游戏逻辑、赛道、车辆、联机与原有入口不变。主菜单、弹窗、加载页和驾驶 HUD 全换半透明玻璃，方向盘横向滑动转向、松手回正，油门刹车两个独立踏板并排在右手边。安装包约 154MB，下载走 GitHub Release，国内可能慢。与原版签名不同，需先卸载原版再安装本版，卸载可能清除原版存档与设置。",
-      "keywords": "卡丁车 赛车 驾驶 mycarting karting",
-      "kicker": "新上架",
-      "name": "MyCarting 卡丁车模拟器液态玻璃版",
-      "notes": "【APK】\n全界面换液态玻璃：主菜单、赛道/车手/房间/驾驶设置等弹窗、加载页、驾驶 HUD 按钮，半透明玻璃、背景模糊、边缘高光、苹果连续曲率圆角成套、果冻回弹动效、弹窗渐显。\n取消摄像头挖孔避让：画面铺满整个屏幕、延伸进挖孔区域，左侧黑色避让带去掉。\n油门和刹车分开：两个独立踏板都在右手边并排，刹车在左、油门在右，同高同尺寸，手指位置越靠上踩得越深，带深度填充显示。\n转向换成三辐方向盘：左下方向盘横向滑动转向，左滑左转、右滑右转，松手自动回正。\n修复 UI 显示不全：画面保持全屏，UI 整体内收，左右各留约一个摄像头宽度，菜单、弹窗、计时/速度面板、方向盘和踏板都不再被边缘裁切。\n方向盘改线性：横向滑动多少、方向盘和转向就跟多少，左右对称，不跳变、不加速，松手回正。\n方向盘离左边缘留一个摄像头距离，右侧踏板距右边缘同样距离，左右对称。\n设置里的布局编辑器同步新控件：编辑器里显示三辐方向盘和右下刹车油门双踏板，拖动/调大小后驾驶界面跟着变，保存、恢复默认、取消都正常。\n方向盘左右限位各 90°（总行程 180°）：左打满 -90°、右打满 +90°，到限位停住不能一直转圈，往回划立即跟随，线性跟手、左右对称、松手回正。\n方向盘与游戏里卡丁车方向盘转角同步：UI 转 22.5°/45°/67.5°/90° 分别对应游戏 25%/50%/75%/打满，不再稍微转一点游戏就打满。\n修复布局编辑器里方向盘被旧数据拉成椭圆：编辑器和驾驶界面方向盘都是正圆，长度/宽度滑杆联动等比，旧的长宽数据升级后自动纠正为正方形，踏板保持竖长方向。\n修复刹车油门死区：手指从踏板底部到顶部全行程线性对应 0% 到 100%，刚按下就有小开度，滑到顶才满，不再滑到大半就提前满、顶部一段没反应，踏板百分比与实际开度一致。\n布局编辑器打开第一帧方向盘就是正圆、长度宽度读数相等，不再先显示细长椭圆、拖一下才变正圆。\n布局编辑器保存生效：拖动/调大小后保存，驾驶界面立即按保存的位置大小显示，重启游戏仍保留；取消恢复进入前布局，恢复默认回到摄像头内收的默认位置。\n转向改横向滑动：手指在方向盘上左滑左转、右滑右转，方向盘图跟着转，滑 105px 打满 90°，四分之一行程 22.5°、半行程 45°，左右限位各 90°、松手回正。\n修复滑一点点游戏里就打满：真实手指位置不再直达游戏转向处理，只按原滑条等效位置喂线性转向值，滑多少转多少。\n方向盘图跟随游戏转向：手动滑动时按手指转角转，辅助跟线自动转向时也跟着游戏方向盘转。\n游戏逻辑、赛道、车辆、联机与原有入口不变。\n安装：与原版签名不同，需先卸载原版再安装本版；卸载可能清除原版存档与设置。后续液态玻璃版可直接覆盖本版升级。",
-      "openSource": "原作者：youknowwoshinailong-dot。本版只改 UI，游戏本体归原作者所有。",
-      "order": 2,
-      "packageName": "cn.shunde.p1.kr41.practice",
-      "screenshots": [
-        {
-          "cap": "液态玻璃驾驶界面",
-          "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/mycarting.jpg",
-          "sub": "方向盘横滑转向 · 双踏板"
-        }
-      ],
-      "short": "MyCarting",
-      "status": "正式版",
-      "subtitle": "卡丁车模拟器 · 液态玻璃 UI",
-      "tagline": "全界面液态玻璃，方向盘横滑转向，油门刹车双踏板。",
-      "version": "1.17.22"
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part3",
+     "sha256": "f27948faab1e81d8a12cb16870d5895302e23cdb37b9247706ad83210a614581",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part3"
+    },
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part4",
+     "sha256": "8a46a446058fdf2613474a104597adacec2cd243796e1acbbc0ee948a8b8772f",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part4"
+    },
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part5",
+     "sha256": "b368d3a7dbe52f3c5c5d8bdee22e998ad5fe7b483fef4f7f65e67498e91756d2",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part5"
+    },
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part6",
+     "sha256": "3471b1e1989c77172283f24e6d9c516a75511532ab991d0f0519f2dc7ff6d477",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part6"
+    },
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part7",
+     "sha256": "91e669ed84e5ed5f3a3c32aa907c003cd55cf209ae8ee6c5b2f3006bda360f44",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part7"
+    },
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part8",
+     "sha256": "7e7d37efe7adbf321a9bd02ea4c0547d21345c8ea3e9f29dd82d52aa2ad19375",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part8"
+    },
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part9",
+     "sha256": "32c5fee4203f21eed6dff1dea8b849ed97177a3218f53e850368b50b38727f05",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part9"
+    },
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part10",
+     "sha256": "9503d37c3e787b246a7bd0f9583db21cf3bb0e2e827c00582a313ea439021098",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part10"
+    },
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part11",
+     "sha256": "bd76f26c49d3ec182305125a72ac59874067781aca8e3c041e7b61f058f82c90",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part11"
+    },
+    {
+     "file": "rustyAC-glass-1.20.58.apk.part12",
+     "sha256": "beeda0ff2cf9f9f9bb0c3de591b4c1b7cbec721905fb9d510579a622432b8f22",
+     "size": 2975409,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/rustyAC-glass-1.20.58.apk.part12"
     }
+   ],
+   "apkSha256": "400e2334207750df12aa6606c6901c4fe761c2ea69c118bff25f01ea4fc890d6",
+   "apkSize": 46975409,
+   "category": "游戏",
+   "changelogApk": "这版是 1.0.0 之后攒的改动。比原版多的东西，一条一条列：\n\n- 外壳竖屏液态玻璃，下载、MOD、设置三页\n- 底部胶囊拖着切页，登录圆钮液滴弹出\n- 控件重叠不融合、不重影，折射是真的\n- 驾驶界面整套液态玻璃，圆角苹果连续曲率\n- 方向盘三辐，没背景圆盘\n- 中心车标跟着开的车自动变，带圆形遮罩\n- 大灯没开灰色，开了发绿光\n- 按下反馈跟按钮形状一致\n- 左右一倍摄像头避让，画面全屏\n- 转速表放大在左上角，挡位不压刻度\n- 倒挡正常显示 R\n- 升降挡跟油门刹车同宽对齐\n- 手刹在刹车左边下边缘对齐\n- BB 加减默认隐藏，编辑器能调回\n- 小横条透明，摄像头不避让\n- 没有首次启动倒计时声明页\n- 长按桌面图标有设置快捷方式\n- 提示用系统原生的，不压按钮\n- 转向加死区和曲线，中间不飘\n- 方向盘左右各 90 度，线性跟手\n- 手指滑出方框继续打方向，松手回正\n- 另一只手按油门刹车不受影响\n- 油门刹车液面涨落，踩多少涨多少\n- 手刹、大灯、升降挡、DRS、增压改直达，不靠按键绑定\n- 暂停真暂停，声音也停\n- 暂停改设置声音不会自己响\n- Mali 显卡第一人称闪退修了\n- 下载能暂停、断点续传\n- 关应用重开接着下，只校验断开那截\n- 检测有单独进度条和剩余时间\n- 下载地区能选，默认国内节点优先、香港兜底\n- 24 路并行，速度每秒刷新，只算真实字节\n- 后台息屏下载不降速\n- 通知和流体云有图标加百分比，能暂停继续\n- 全下完才绿，没下完写清缺什么\n- DLC 没下完不挡进游戏\n- DLC 一页勾完，本体必下放第一个\n- 进软件先要文件权限，没给明说\n- 游戏文件下到 Download/assettocorsa，不进私有目录\n- 自动放 .nomedia，相册不扫游戏图片\n- MOD 放 Download/assettocorsa/mods，扫到自动启用\n- MOD 列表点一下启停\n- 导入 MOD 点圆钮直接选文件\n- 文件管理器双列复制移动，不用 root\n- 资源自动扫几个目录，找到直接用\n- 设置能切简体中文和英文\n- 设置项点开弹框直接改\n- 联机房间进不去、卡死闪退修了\n- 身份、设置、回放状态存自己包里\n- Steam 登录页液态玻璃，手机应用确认能用\n- 启动不再闪退\n- 返回逐级回上一页，不直接回桌面\n\n需要 Steam 版神力科莎账号登录下资源。和原版共存，原版别卸载，卸了已下载的资源就没了。\n\n原作者 jinyueqingfeng，原项目 rustyAC（github.com/jinyueqingfeng/ACM），二改 NanCypress。交流群 176522265。",
+   "developer": "NanCypress（二改）",
+   "developerShort": "NanCypress",
+   "featured": false,
+   "getNote": "安装包约 45MB，分 12 段从 GitHub 镜像下载、自动合并并校验完整性，完后调起系统安装器。与原版共存，原版不要卸载，已下载的资源会丢。",
+   "gradient": "linear-gradient(150deg,#1a0505,#7f1d1d 55%,#dc2626)",
+   "highlights": [
+    "液态玻璃外壳：真折射，控件重叠不融合、不重影",
+    "Steam 登录下载游戏资源",
+    "分部分下载可暂停续传，后台通知加流体云",
+    "驾驶触屏液态玻璃贴图，方向盘线性跟手 ±90°",
+    "与原版共存安装，原版不要卸载"
+   ],
+   "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/acm.png?v=1.0.0",
+   "id": "acm",
+   "intro": "ACM 是神力科莎（Assetto Corsa）安卓版 rustyAC 的液态玻璃二改：外壳换成液态玻璃，驾驶触屏整套重绘。需要 Steam 版神力科莎账号登录下载游戏资源，资源下到手机 Download/assettocorsa 目录。与原版共存安装，原版千万不要卸载，已下载的资源会丢。原作者 jinyueqingfeng，原项目 rustyAC，二改 NanCypress。交流群 176522265。",
+   "keywords": "神力科莎 assetto corsa acm rustyac 赛车 驾驶",
+   "kicker": "更新",
+   "name": "ACM",
+   "notes": "【APK】\n这版是 1.0.0 之后攒的改动。比原版多的东西，一条一条列：\n\n- 外壳竖屏液态玻璃，下载、MOD、设置三页\n- 底部胶囊拖着切页，登录圆钮液滴弹出\n- 控件重叠不融合、不重影，折射是真的\n- 驾驶界面整套液态玻璃，圆角苹果连续曲率\n- 方向盘三辐，没背景圆盘\n- 中心车标跟着开的车自动变，带圆形遮罩\n- 大灯没开灰色，开了发绿光\n- 按下反馈跟按钮形状一致\n- 左右一倍摄像头避让，画面全屏\n- 转速表放大在左上角，挡位不压刻度\n- 倒挡正常显示 R\n- 升降挡跟油门刹车同宽对齐\n- 手刹在刹车左边下边缘对齐\n- BB 加减默认隐藏，编辑器能调回\n- 小横条透明，摄像头不避让\n- 没有首次启动倒计时声明页\n- 长按桌面图标有设置快捷方式\n- 提示用系统原生的，不压按钮\n- 转向加死区和曲线，中间不飘\n- 方向盘左右各 90 度，线性跟手\n- 手指滑出方框继续打方向，松手回正\n- 另一只手按油门刹车不受影响\n- 油门刹车液面涨落，踩多少涨多少\n- 手刹、大灯、升降挡、DRS、增压改直达，不靠按键绑定\n- 暂停真暂停，声音也停\n- 暂停改设置声音不会自己响\n- Mali 显卡第一人称闪退修了\n- 下载能暂停、断点续传\n- 关应用重开接着下，只校验断开那截\n- 检测有单独进度条和剩余时间\n- 下载地区能选，默认国内节点优先、香港兜底\n- 24 路并行，速度每秒刷新，只算真实字节\n- 后台息屏下载不降速\n- 通知和流体云有图标加百分比，能暂停继续\n- 全下完才绿，没下完写清缺什么\n- DLC 没下完不挡进游戏\n- DLC 一页勾完，本体必下放第一个\n- 进软件先要文件权限，没给明说\n- 游戏文件下到 Download/assettocorsa，不进私有目录\n- 自动放 .nomedia，相册不扫游戏图片\n- MOD 放 Download/assettocorsa/mods，扫到自动启用\n- MOD 列表点一下启停\n- 导入 MOD 点圆钮直接选文件\n- 文件管理器双列复制移动，不用 root\n- 资源自动扫几个目录，找到直接用\n- 设置能切简体中文和英文\n- 设置项点开弹框直接改\n- 联机房间进不去、卡死闪退修了\n- 身份、设置、回放状态存自己包里\n- Steam 登录页液态玻璃，手机应用确认能用\n- 启动不再闪退\n- 返回逐级回上一页，不直接回桌面\n\n需要 Steam 版神力科莎账号登录下资源。和原版共存，原版别卸载，卸了已下载的资源就没了。\n\n原作者 jinyueqingfeng，原项目 rustyAC（github.com/jinyueqingfeng/ACM），二改 NanCypress。交流群 176522265。",
+   "openSource": "原作者：jinyueqingfeng。原项目：https://github.com/jinyueqingfeng/ACM（rustyAC）。二改：NanCypress。交流群 176522265。",
+   "order": 3,
+   "packageName": "com.rustyac.glassui",
+   "screenshots": [
+    {
+     "cap": "车尾视角",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-1.jpg?v=2",
+     "sub": "奥迪 TT 杯赛车 · 液态玻璃触屏"
+    },
+    {
+     "cap": "驾驶舱视角",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-2.jpg?v=2",
+     "sub": "赛车座舱 · 方向盘与双踏板"
+    },
+    {
+     "cap": "驾驶舱视角",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-3.jpg?v=2",
+     "sub": "宝马座舱 · 转速表与升降挡"
+    },
+    {
+     "cap": "驾驶舱视角",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-4.jpg?v=2",
+     "sub": "保时捷敞篷 · 方向盘线性跟手"
+    },
+    {
+     "cap": "驾驶舱视角",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/acm-5.jpg?v=2",
+     "sub": "法拉利座舱 · 油门刹车双踏板"
+    }
+   ],
+   "short": "ACM",
+   "sourceUrl": "https://github.com/jinyueqingfeng/ACM",
+   "status": "正式版",
+   "subtitle": "神力科莎安卓版 · 液态玻璃",
+   "tagline": "神力科莎装进口袋，液态玻璃外壳，方向盘线性跟手。",
+   "version": "1.20.58"
   },
-  "manifestMirrors": [
-    "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
-    "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
-    "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
-    "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
-    "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/manifest.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/manifest.json",
-    "https://lnan1314.github.io/nancypress-store/manifest.json"
+  "crystalwheel": {
+   "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+   "apkFile": "CrystalWheel-glass-1.0.1.apk",
+   "apkMirrors": [
+    "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+    "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+    "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+    "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+    "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/CrystalWheel-glass-1.0.1.apk"
+   ],
+   "apkSize": 1086967,
+   "category": "游戏工具",
+   "changelogApk": "修复所有按键失效（只有方向盘和油门刹车能用）：按键映射改为等电脑确认、未确认自动重发，按键按下时也会补发；老配置缺失的默认六键自动补齐。\n方向盘延迟优化：触摸转向立即发送不走节流，取触摸合并事件最新位置；空闲不再每帧发包堵住转向包；陀螺仪转向平滑加快、滞后减小。",
+   "changelogExe": "修复所有按键失效：服务端内置全部按键默认映射，映射下发丢失也能用；自动给欧卡2档案每个动作补键盘绑定（只有手柄绑定的档案也能认键盘注入），退出自动还原；键盘注入带虚拟键码，被系统拒绝时日志提示。\n同步新版驾驶界面与方向盘延迟优化，正式连接手机与电脑必须同为 1.0.1 一起换。",
+   "developer": "NanCypress（二改界面）",
+   "developerShort": "NanCypress",
+   "exe": "https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe",
+   "exeFile": "CrystalWheel-glass-1.0.1.exe",
+   "exeMirrors": [
+    "https://gh-proxy.com/https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe",
+    "https://ghproxy.net/https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe",
+    "https://github.com/lnan1314/nancypress-store/releases/download/v1.0.1/CrystalWheel-glass-1.0.1.exe"
+   ],
+   "exeParts": [
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part1",
+     "sha256": "0c42620a99cfc1ef986caba1c7d22d9de1cae3c3f1dd7d4da7fead1a47fddc0e",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part1"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part2",
+     "sha256": "90b74ea307fd066b02db19ab1a4e0645d3aa4be236b5ef6e4631b90d917f1f88",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part2"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part3",
+     "sha256": "5d1eff3695bdeb06172efd4e090662971a964f8df981a08d1dcb281439a22101",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part3"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part4",
+     "sha256": "3e66660e2a3db5dc1695c597cf1c86367f51e98717344defff245b7394b466e3",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part4"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part5",
+     "sha256": "aa4c764acdd20e21ad9c7b7661d7f23499cb0a4a983128974120c71042f39ca8",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part5"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part6",
+     "sha256": "451ee9eece6cffc5f6d61b515fc7759adc8f87727934dec76d56c85e2778de3d",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part6"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part7",
+     "sha256": "dd09a462a9c1f124753d96fb4196d2746c978340975e18207be2f30f66e495b3",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part7"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part8",
+     "sha256": "72dc7234c3ca2a1faa5cd449192c247e94adf8e61500b02091212b9582e992d9",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part8"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part9",
+     "sha256": "e66ba89d2ac34c6f7b54675bbe18c18ea89262bacd02a5737fab5f5d3189b2b2",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part9"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part10",
+     "sha256": "43b34768c26400c6d01772a41c72e1e66ce911f8a86f2b0ce7db9468fe8af795",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part10"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part11",
+     "sha256": "f3896358c6627ce527027ea5b5dbfd9225cbf9a4dde4dc70b5eb2d7f101c2e5d",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part11"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part12",
+     "sha256": "0b1584b7a2f76cd2b1ff07b0b943b98d5fc95672eaf5ace900b206bdb1731b93",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part12"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part13",
+     "sha256": "699b73eef0c60ab58d41c8b20b4d62d5e294dcb7712d13dc89bfa93118b32731",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part13"
+    },
+    {
+     "file": "CrystalWheel-glass-1.0.1.exe.part14",
+     "sha256": "8de9df0baf8483b56dfe557384cb12dbb0736d8991f9002f84629b2ee7a9f1d5",
+     "size": 3964342,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/CrystalWheel-glass-1.0.1.exe.part14"
+    }
+   ],
+   "exeSha256": "970df44346f2409fe7d36c49304d760d977a1a1d94924340bb08641ec0a74b2d",
+   "exeSize": 55964342,
+   "featured": true,
+   "getNote": "点获取后，弹窗里第一个按钮下载 APK、第二个下载 EXE，分开下载、互不影响。",
+   "gradient": "linear-gradient(150deg,#123a6d,#1c6dd9 55%,#39b6e8)",
+   "highlights": [
+    "液态玻璃界面：悬浮玻璃控件、连续曲率圆角、果冻回弹动效",
+    "自动挡 PRND 与序列档可切换：前推降档、后拉升档、点空挡回 N",
+    "陀螺仪转向与触摸方向盘两种开法",
+    "160 表底码表、完整灯光控件、可替换的左下六键",
+    "演示模式不用连接电脑也能先摸界面",
+    "配置存在手机本地，重连不用重新设置"
+   ],
+   "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/crystalwheel.png?v=0.1.43",
+   "id": "crystalwheel",
+   "intro": "CrystalWheel 把安卓手机变成电脑游戏的方向盘：手机横屏当方向盘和踏板，电脑端运行接收程序，两个设备在同一局域网配对后就能开。这一版在原项目基础上只重做界面，换成液态玻璃风格，核心连接与控制功能为原作者成果。",
+   "keywords": "方向盘 驾驶 游戏 陀螺仪 模拟 crystal wheel",
+   "kicker": "精选推荐",
+   "name": "CrystalWheel 液态玻璃版",
+   "notes": "【APK】\n修复所有按键失效（只有方向盘和油门刹车能用）：按键映射改为等电脑确认、未确认自动重发，按键按下时也会补发；老配置缺失的默认六键自动补齐。\n方向盘延迟优化：触摸转向立即发送不走节流，取触摸合并事件最新位置；空闲不再每帧发包堵住转向包；陀螺仪转向平滑加快、滞后减小。\n【EXE】\n修复所有按键失效：服务端内置全部按键默认映射，映射下发丢失也能用；自动给欧卡2档案每个动作补键盘绑定（只有手柄绑定的档案也能认键盘注入），退出自动还原；键盘注入带虚拟键码，被系统拒绝时日志提示。\n同步新版驾驶界面与方向盘延迟优化，正式连接手机与电脑必须同为 1.0.1 一起换。",
+   "openSource": "原作者：AAA斯堪尼亚重卡朱师傅。原项目：https://github.com/Zrx66688/CrystalWheel（MIT 开源）。本版只改 UI，核心功能归原作者所有。",
+   "order": 1,
+   "packageName": "com.pocketwheel.app",
+   "screenshots": [
+    {
+     "cap": "横屏就是方向盘",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/demo.jpg",
+     "sub": "演示模式 · 仪表、挡位与灯光一目了然"
+    },
+    {
+     "cap": "陀螺仪转向",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/gyro.jpg",
+     "sub": "把手机当方向盘转，踏板在两侧"
+    },
+    {
+     "cap": "手感设置",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/settings.jpg",
+     "sub": "转向、踏板、配色，调整即时生效"
+    },
+    {
+     "cap": "可替换按键",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/keypicker.jpg",
+     "sub": "左下六键自己定"
+    },
+    {
+     "cap": "配对连接",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/pairing.jpg",
+     "sub": "Wi-Fi 局域网或 USB，演示模式免连接"
+    }
+   ],
+   "short": "CrystalWheel",
+   "sourceUrl": "https://github.com/Zrx66688/CrystalWheel",
+   "status": "正式版",
+   "subtitle": "手机变电脑游戏方向盘",
+   "tagline": "把手机横过来，就是一台方向盘。液态玻璃界面，自动挡和序列档都能开。",
+   "version": "1.0.1"
+  },
+  "mycarting": {
+   "apkFile": "MyCarting-glass-1.17.22.apk",
+   "apkParts": [
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part1",
+     "sha256": "d4951f7372ec9af7f3503b8916c7b2595d258ef81cc5bab232d4c74076b4f4e8",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part1"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part2",
+     "sha256": "ea8f085cfb25d749d9d6f2753e442320b4024adf046538ccb739d582cd3efa3f",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part2"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part3",
+     "sha256": "5853b19b7d891f60c4b951689ae765e16630f34b91559e03088752715190d272",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part3"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part4",
+     "sha256": "8a222705c4a1ae45309d442d51966df28e35c4f70de4474b41a4b698a5cce889",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part4"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part5",
+     "sha256": "8929671594f1af13c80585eab9552193449f0c31f4c27d001112d84859a74e08",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part5"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part6",
+     "sha256": "6cc695eb37c229c09ff1d40ae56f46db74736c291e4696eb3f5ec09d48e13698",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part6"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part7",
+     "sha256": "4749f8379111b0bba775cd1c1b54f43e06f8f731280c8a88edd3c036b83c93b3",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part7"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part8",
+     "sha256": "57bdcf428f489f2b14b083ef7fd1a07e4ef8edf65f9d6d6854bbd9a2c55983a3",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part8"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part9",
+     "sha256": "7d8809793b61f9a4ebfd03b70c1d54f95de59c474b84f14d531f6bb3cc2bb1a2",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part9"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part10",
+     "sha256": "aa27461d8027b7a0860133ebe2cf153e6446b64cd413b9405300c2f8cb17e439",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part10"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part11",
+     "sha256": "46aff943ac7f4d673763aa2a2e18735b7a6ae38eaed8672502c22e76b40b8dd0",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part11"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part12",
+     "sha256": "bb01da52c9ffb72cf114e940f5776eccf258b2fd995f3a6f2cd8babb4dd2e9d8",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part12"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part13",
+     "sha256": "a322e316c6747a4550dee8a01c6ae2993213b90fc47ad4de0ed68ab4418a1baf",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part13"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part14",
+     "sha256": "88528580d68c8b09726e1c75cadb4cfe01b12bc82756d2d095eb02affd928922",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part14"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part15",
+     "sha256": "6756fbf806c3c10214289c8e9b8e6bbfc8ed3d0abbd018863ace16ea01c65f82",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part15"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part16",
+     "sha256": "004533952a8cdbb515805259afb014268c4eac58e452a04a99b1fe9cd7f04b60",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part16"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part17",
+     "sha256": "ddfc6f7014e1678c6986b0bcfdb43b7e86396962cd4a4fca47866d86823a26d9",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part17"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part18",
+     "sha256": "d354b815e288f983a71fbd4041d687061ba40dcc07e650a570ba9b23f7ee4b24",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part18"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part19",
+     "sha256": "73804f3b115c3c16d5a2e27f4a95bbb50b096c44064ea3ab3f80c15b85553dcf",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part19"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part20",
+     "sha256": "3049aca5325775ebcf39c41037bce1ba1ccea118baf45eca904db0708d60bca1",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part20"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part21",
+     "sha256": "89b53982691e3a6973c55cfc3f5e43de04750443901dd41a9bbe4f59db71085e",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part21"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part22",
+     "sha256": "f8a4de08137458f7126f8570e04378940065cc48d0f759dc2368b431f63e56c8",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part22"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part23",
+     "sha256": "ae5c9363ad7f59bb53d856a1a596c8627bda639083c30258409fa31e753e2666",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part23"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part24",
+     "sha256": "17a928f9273f2fbdb8dd2da3a477cf7cd6082ff2c946df674bdde2b31637e2d1",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part24"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part25",
+     "sha256": "778942262bfaf2c249724d9697b7ab0348a51f70c60743478e28f85ee9c46961",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part25"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part26",
+     "sha256": "30df3fa103df4a24017f038e55989e6468b9050d54899fb118babd110632886f",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part26"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part27",
+     "sha256": "c63e6d37153b66304d15c3cfe9166067908d7c12af96e935ecfe408e91e1aa8f",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part27"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part28",
+     "sha256": "458958d68993abf0ae62e62bfcb017b1bcbfc85b07a9bafcb3cb5ca3b5bc58dd",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part28"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part29",
+     "sha256": "7a0accfb2f11ef2fc66ac1fdc7c4a30a45cf8f08cb2889ca3a08de5ac94c2139",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part29"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part30",
+     "sha256": "fc5c6158c54d438debd33adf7a92f63efaa6d179f435b9ea5ccd4c96ef38869f",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part30"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part31",
+     "sha256": "163bf8a62bad4ae368402a3ad1877797b32c29fe0578bc64396162caf82b3e8c",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part31"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part32",
+     "sha256": "f7b0760d8d92e6c5bb2bfd008a835cb39ba524cc42bc05cfc474a9e62da356c0",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part32"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part33",
+     "sha256": "4c439e90473d1f9a12685b00da57f0547dfbb209d1343443e5af530f0872816e",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part33"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part34",
+     "sha256": "dadc1fe6b8bcbf516fcd7fc85620f954ea622d4272d400342e65aeff7865718f",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part34"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part35",
+     "sha256": "e5d2ab22890515e0a9223a97854e53cd16bc19ec0d35cf7ace0d67092d9073e5",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part35"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part36",
+     "sha256": "2d1582d8c39753fe409285df7a2544acc7f58018410497a8d8c2d9acb5ef8994",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part36"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part37",
+     "sha256": "95127c2e19a983ff50c861d1df1417a0fcd913a24f74740dc6a078d054a720e9",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part37"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part38",
+     "sha256": "839b225a5f0f5f08d864077f5234791570f303523712b25f60e299001f634d34",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part38"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part39",
+     "sha256": "894e7de5cb7576d236626d919f52e182b5d9250e44acd4e143714e8e3bfae039",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part39"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part40",
+     "sha256": "2f9c21871f93350efe56ee7bc66b81b777b5365ab5b6a437d8c09954c9b77ca8",
+     "size": 4000000,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part40"
+    },
+    {
+     "file": "MyCarting-glass-1.17.22.apk.part41",
+     "sha256": "cb1d9e1d526bc5eba3f6a92b64c0f8cc7b2d1442edbcda46a27d37a604aa2f76",
+     "size": 1007657,
+     "url": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/MyCarting-glass-1.17.22.apk.part41"
+    }
+   ],
+   "apkSha256": "266d34c08e5cd9641e4b01c0d96c34944105a493007d9e7617b013aa9b92a1d1",
+   "apkSize": 161007657,
+   "category": "游戏",
+   "changelogApk": "全界面换液态玻璃：主菜单、赛道/车手/房间/驾驶设置等弹窗、加载页、驾驶 HUD 按钮，半透明玻璃、背景模糊、边缘高光、苹果连续曲率圆角成套、果冻回弹动效、弹窗渐显。\n取消摄像头挖孔避让：画面铺满整个屏幕、延伸进挖孔区域，左侧黑色避让带去掉。\n油门和刹车分开：两个独立踏板都在右手边并排，刹车在左、油门在右，同高同尺寸，手指位置越靠上踩得越深，带深度填充显示。\n转向换成三辐方向盘：左下方向盘横向滑动转向，左滑左转、右滑右转，松手自动回正。\n修复 UI 显示不全：画面保持全屏，UI 整体内收，左右各留约一个摄像头宽度，菜单、弹窗、计时/速度面板、方向盘和踏板都不再被边缘裁切。\n方向盘改线性：横向滑动多少、方向盘和转向就跟多少，左右对称，不跳变、不加速，松手回正。\n方向盘离左边缘留一个摄像头距离，右侧踏板距右边缘同样距离，左右对称。\n设置里的布局编辑器同步新控件：编辑器里显示三辐方向盘和右下刹车油门双踏板，拖动/调大小后驾驶界面跟着变，保存、恢复默认、取消都正常。\n方向盘左右限位各 90°（总行程 180°）：左打满 -90°、右打满 +90°，到限位停住不能一直转圈，往回划立即跟随，线性跟手、左右对称、松手回正。\n方向盘与游戏里卡丁车方向盘转角同步：UI 转 22.5°/45°/67.5°/90° 分别对应游戏 25%/50%/75%/打满，不再稍微转一点游戏就打满。\n修复布局编辑器里方向盘被旧数据拉成椭圆：编辑器和驾驶界面方向盘都是正圆，长度/宽度滑杆联动等比，旧的长宽数据升级后自动纠正为正方形，踏板保持竖长方向。\n修复刹车油门死区：手指从踏板底部到顶部全行程线性对应 0% 到 100%，刚按下就有小开度，滑到顶才满，不再滑到大半就提前满、顶部一段没反应，踏板百分比与实际开度一致。\n布局编辑器打开第一帧方向盘就是正圆、长度宽度读数相等，不再先显示细长椭圆、拖一下才变正圆。\n布局编辑器保存生效：拖动/调大小后保存，驾驶界面立即按保存的位置大小显示，重启游戏仍保留；取消恢复进入前布局，恢复默认回到摄像头内收的默认位置。\n转向改横向滑动：手指在方向盘上左滑左转、右滑右转，方向盘图跟着转，滑 105px 打满 90°，四分之一行程 22.5°、半行程 45°，左右限位各 90°、松手回正。\n修复滑一点点游戏里就打满：真实手指位置不再直达游戏转向处理，只按原滑条等效位置喂线性转向值，滑多少转多少。\n方向盘图跟随游戏转向：手动滑动时按手指转角转，辅助跟线自动转向时也跟着游戏方向盘转。\n游戏逻辑、赛道、车辆、联机与原有入口不变。\n安装：与原版签名不同，需先卸载原版再安装本版；卸载可能清除原版存档与设置。后续液态玻璃版可直接覆盖本版升级。",
+   "developer": "NanCypress（二改界面）",
+   "developerShort": "NanCypress",
+   "featured": false,
+   "getNote": "安装包约 154MB，分 41 段从 GitHub 镜像下载、自动合并并校验完整性，完后调起系统安装器。与原版签名不同，需先卸载原版再安装本版。",
+   "gradient": "linear-gradient(150deg,#0c1418,#14532d 55%,#65a30d)",
+   "highlights": [
+    "全界面液态玻璃：半透明玻璃、背景模糊、边缘高光、苹果连续曲率圆角",
+    "三辐方向盘横滑转向，左右各 90° 限位，松手自动回正",
+    "油门刹车双踏板并排，手指越靠上踩得越深",
+    "画面铺满全屏延伸进挖孔区，UI 内收不被裁切",
+    "布局编辑器同步新控件，拖动调大小保存生效"
+   ],
+   "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/mycarting.png?v=0.1.43",
+   "id": "mycarting",
+   "intro": "MyCarting 卡丁车模拟器的液态玻璃 UI 改版：只改 UI，游戏逻辑、赛道、车辆、联机与原有入口不变。主菜单、弹窗、加载页和驾驶 HUD 全换半透明玻璃，方向盘横向滑动转向、松手回正，油门刹车两个独立踏板并排在右手边。安装包约 154MB，下载走 GitHub Release，国内可能慢。与原版签名不同，需先卸载原版再安装本版，卸载可能清除原版存档与设置。",
+   "keywords": "卡丁车 赛车 驾驶 mycarting karting",
+   "kicker": "新上架",
+   "name": "MyCarting 卡丁车模拟器液态玻璃版",
+   "notes": "【APK】\n全界面换液态玻璃：主菜单、赛道/车手/房间/驾驶设置等弹窗、加载页、驾驶 HUD 按钮，半透明玻璃、背景模糊、边缘高光、苹果连续曲率圆角成套、果冻回弹动效、弹窗渐显。\n取消摄像头挖孔避让：画面铺满整个屏幕、延伸进挖孔区域，左侧黑色避让带去掉。\n油门和刹车分开：两个独立踏板都在右手边并排，刹车在左、油门在右，同高同尺寸，手指位置越靠上踩得越深，带深度填充显示。\n转向换成三辐方向盘：左下方向盘横向滑动转向，左滑左转、右滑右转，松手自动回正。\n修复 UI 显示不全：画面保持全屏，UI 整体内收，左右各留约一个摄像头宽度，菜单、弹窗、计时/速度面板、方向盘和踏板都不再被边缘裁切。\n方向盘改线性：横向滑动多少、方向盘和转向就跟多少，左右对称，不跳变、不加速，松手回正。\n方向盘离左边缘留一个摄像头距离，右侧踏板距右边缘同样距离，左右对称。\n设置里的布局编辑器同步新控件：编辑器里显示三辐方向盘和右下刹车油门双踏板，拖动/调大小后驾驶界面跟着变，保存、恢复默认、取消都正常。\n方向盘左右限位各 90°（总行程 180°）：左打满 -90°、右打满 +90°，到限位停住不能一直转圈，往回划立即跟随，线性跟手、左右对称、松手回正。\n方向盘与游戏里卡丁车方向盘转角同步：UI 转 22.5°/45°/67.5°/90° 分别对应游戏 25%/50%/75%/打满，不再稍微转一点游戏就打满。\n修复布局编辑器里方向盘被旧数据拉成椭圆：编辑器和驾驶界面方向盘都是正圆，长度/宽度滑杆联动等比，旧的长宽数据升级后自动纠正为正方形，踏板保持竖长方向。\n修复刹车油门死区：手指从踏板底部到顶部全行程线性对应 0% 到 100%，刚按下就有小开度，滑到顶才满，不再滑到大半就提前满、顶部一段没反应，踏板百分比与实际开度一致。\n布局编辑器打开第一帧方向盘就是正圆、长度宽度读数相等，不再先显示细长椭圆、拖一下才变正圆。\n布局编辑器保存生效：拖动/调大小后保存，驾驶界面立即按保存的位置大小显示，重启游戏仍保留；取消恢复进入前布局，恢复默认回到摄像头内收的默认位置。\n转向改横向滑动：手指在方向盘上左滑左转、右滑右转，方向盘图跟着转，滑 105px 打满 90°，四分之一行程 22.5°、半行程 45°，左右限位各 90°、松手回正。\n修复滑一点点游戏里就打满：真实手指位置不再直达游戏转向处理，只按原滑条等效位置喂线性转向值，滑多少转多少。\n方向盘图跟随游戏转向：手动滑动时按手指转角转，辅助跟线自动转向时也跟着游戏方向盘转。\n游戏逻辑、赛道、车辆、联机与原有入口不变。\n安装：与原版签名不同，需先卸载原版再安装本版；卸载可能清除原版存档与设置。后续液态玻璃版可直接覆盖本版升级。",
+   "openSource": "原作者：youknowwoshinailong-dot。本版只改 UI，游戏本体归原作者所有。",
+   "order": 2,
+   "packageName": "cn.shunde.p1.kr41.practice",
+   "screenshots": [
+    {
+     "cap": "液态玻璃驾驶界面",
+     "img": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/shots/mycarting.jpg",
+     "sub": "方向盘横滑转向 · 双踏板"
+    }
+   ],
+   "short": "MyCarting",
+   "status": "正式版",
+   "subtitle": "卡丁车模拟器 · 液态玻璃 UI",
+   "tagline": "全界面液态玻璃，方向盘横滑转向，油门刹车双踏板。",
+   "version": "1.17.22"
+  }
+ },
+ "manifestMirrors": [
+  "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
+  "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
+  "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
+  "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/manifest.json",
+  "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/manifest.json",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/manifest.json",
+  "https://lnan1314.github.io/nancypress-store/manifest.json"
+ ],
+ "name": "NanCypress 软件发布",
+ "store": {
+  "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+  "apkFile": "NanCypress-Store-0.1.78.apk",
+  "apkMirrors": [
+   "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+   "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+   "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+   "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+   "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.78.apk"
   ],
-  "name": "NanCypress 软件发布",
-  "store": {
-    "apk": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
-    "apkFile": "NanCypress-Store-0.1.78.apk",
-    "apkMirrors": [
-      "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
-      "https://fastly.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
-      "https://gcore.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
-      "https://testingcf.jsdelivr.net/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
-      "https://cdn.statically.io/gh/lnan1314/nancypress-store@main/downloads/NanCypress-Store-0.1.78.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/lnan1314/nancypress-store/main/downloads/NanCypress-Store-0.1.78.apk"
-    ],
-    "apkSize": 427898,
-    "changelogApk": "UI 和交互同步 ACM 已验证做法：功能层全真折射，控件重叠不融合、不重影，滚动时折射逐帧同步。底部栏、搜索钮、返回键、获取键、弹窗按钮、搜索栏、磨砂滑杆、外观三选全用开源组件原样。纯白浅灰背景、内容区普通白卡。顶部渐变、滑杆拖动、跟随系统、下载、侧滑逐级返回保留。",
-    "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.78",
-    "id": "store",
-    "name": "NC Store",
-    "notes": "【安装包】\nUI 和交互同步 ACM 已验证做法：功能层全真折射，控件重叠不融合、不重影，滚动时折射逐帧同步。底部栏、搜索钮、返回键、获取键、弹窗按钮、搜索栏、磨砂滑杆、外观三选全用开源组件原样。纯白浅灰背景、内容区普通白卡。顶部渐变、滑杆拖动、跟随系统、下载、侧滑逐级返回保留。",
-    "subtitle": "手机商店，读 GitHub 清单下载和更新",
-    "version": "0.1.78"
-  },
-  "updatedAt": "2027-01-02T03:20:00+08:00",
-  "website": "https://lnan1314.github.io/nancypress-store/",
-  "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
+  "apkSize": 427898,
+  "changelogApk": "UI 和交互同步 ACM 已验证做法：功能层全真折射，控件重叠不融合、不重影，滚动时折射逐帧同步。底部栏、搜索钮、返回键、获取键、弹窗按钮、搜索栏、磨砂滑杆、外观三选全用开源组件原样。纯白浅灰背景、内容区普通白卡。顶部渐变、滑杆拖动、跟随系统、下载、侧滑逐级返回保留。",
+  "icon": "https://cdn.jsdelivr.net/gh/lnan1314/nancypress-store@main/assets/nc-store.png?v=0.1.78",
+  "id": "store",
+  "name": "NC Store",
+  "notes": "【安装包】\nUI 和交互同步 ACM 已验证做法：功能层全真折射，控件重叠不融合、不重影，滚动时折射逐帧同步。底部栏、搜索钮、返回键、获取键、弹窗按钮、搜索栏、磨砂滑杆、外观三选全用开源组件原样。纯白浅灰背景、内容区普通白卡。顶部渐变、滑杆拖动、跟随系统、下载、侧滑逐级返回保留。",
+  "subtitle": "手机商店，读 GitHub 清单下载和更新",
+  "version": "0.1.78"
+ },
+ "updatedAt": "2027-01-02T14:43:23+08:00",
+ "website": "https://lnan1314.github.io/nancypress-store/",
+ "websiteMirror": "https://rawcdn.githack.com/lnan1314/nancypress-store/main/index.html"
 }
